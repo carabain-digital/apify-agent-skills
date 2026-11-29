@@ -171,6 +171,12 @@ billed per result to your own Apify account.
 | [Bandsintown Events Scraper](skills/bandsintown-events/SKILL.md) | Scrape bandsintown.com concert and tour dates by artist: date, venue, city, country, coordinates, tickets, status. Export JSON/CSV. No account needed. | `bandsintown-events` | [Apify Store](https://apify.com/carabain-digital/bandsintown-events?fpr=4ijnom) |
 | [TicketSwap Listings Scraper](skills/ticketswap-listings/SKILL.md) | Scrape TicketSwap resale listings: price per ticket with fees, face value, quantity, seats, ticket type, event, venue. Sold prices too. Export JSON/CSV/Excel. | `ticketswap-listings` | [Apify Store](https://apify.com/carabain-digital/ticketswap-listings?fpr=4ijnom) |
 
+## Sports betting odds
+
+| Skill | What it does | `--skill` | Actor |
+|---|---|---|---|
+| [Netherlands Surebets Finder](skills/netherlands-surebets/SKILL.md) | Find surebets across 19 Dutch bookmakers (Unibet, TOTO, BetCity, 888, Circus, VBET...): best odds, stakes and guaranteed profit per bet. JSON, CSV, API. | `netherlands-surebets` | [Apify Store](https://apify.com/carabain-digital/netherlands-surebets?fpr=4ijnom) |
+
 ## More tools
 
 | Skill | What it does | `--skill` | Actor |
