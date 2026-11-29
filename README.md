@@ -175,7 +175,11 @@ billed per result to your own Apify account.
 
 | Skill | What it does | `--skill` | Actor |
 |---|---|---|---|
+| [BetCity Odds Scraper](skills/betcity-odds/SKILL.md) | Scrape BetCity NL betting odds: 1X2, over/under, handicap, BTTS and all markets for football, tennis and 20+ sports, live and pre-match. JSON, CSV, Excel. | `betcity-odds` | [Apify Store](https://apify.com/carabain-digital/betcity-odds?fpr=4ijnom) |
+| [Jack's Odds Scraper](skills/jacks-odds/SKILL.md) | Scrape Jack's NL betting odds: 1X2, over/under, handicap, BTTS and all markets for football, tennis and 20+ sports, live and pre-match. JSON, CSV, Excel. | `jacks-odds` | [Apify Store](https://apify.com/carabain-digital/jacks-odds?fpr=4ijnom) |
 | [Netherlands Surebets Finder](skills/netherlands-surebets/SKILL.md) | Find surebets across 19 Dutch bookmakers (Unibet, TOTO, BetCity, 888, Circus, VBET...): best odds, stakes and guaranteed profit per bet. JSON, CSV, API. | `netherlands-surebets` | [Apify Store](https://apify.com/carabain-digital/netherlands-surebets?fpr=4ijnom) |
+| [TOTO Odds Scraper](skills/toto-odds/SKILL.md) | Scrape TOTO betting odds: 1X2, over/under, handicap, BTTS and all markets for football, tennis and 15+ sports, live and pre-match. JSON, CSV, Excel. | `toto-odds` | [Apify Store](https://apify.com/carabain-digital/toto-odds?fpr=4ijnom) |
+| [Unibet Odds Scraper](skills/unibet-odds/SKILL.md) | Scrape Unibet NL betting odds: 1X2, over/under, handicap, BTTS and all markets for football, tennis and 20+ sports, live and pre-match. JSON, CSV, Excel. | `unibet-odds` | [Apify Store](https://apify.com/carabain-digital/unibet-odds?fpr=4ijnom) |
 
 ## More tools
 
