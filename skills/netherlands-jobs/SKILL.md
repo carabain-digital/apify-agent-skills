@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/netherlands-jobs").call(run_input={"keyword": "verpleegkundige", "location": "Utrecht", "limit": 100})
+run = client.actor("carabain-digital/netherlands-jobs").call(run_input={'keyword': 'verpleegkundige', 'location': 'Utrecht', 'limit': 100})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -113,3 +113,5 @@ Pay per result: $0.75 per 1,000 job postings on the Apify Free plan, less on pai
 - Full details: $1.00 per 1,000. Opens each job's detail page on Jobbird: full description, apply link and extra fields. Nationale Vacaturebank and Intermediair jobs already have one and are not charged.
 
 Store page, reviews and full documentation: [Netherlands Jobs Scraper](https://apify.com/carabain-digital/netherlands-jobs?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [Netherlands Jobs Scraper on data.carabaindigital.com](https://data.carabaindigital.com/actors/netherlands-jobs/)

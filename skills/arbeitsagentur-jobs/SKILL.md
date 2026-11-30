@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/arbeitsagentur-jobs").call(run_input={"keyword": "Pflegefachkraft", "location": "Hamburg", "radius_km": 25, "posted_since_days": 7, "limit": 50, "includeDetails": false})
+run = client.actor("carabain-digital/arbeitsagentur-jobs").call(run_input={'keyword': 'Pflegefachkraft', 'location': 'Hamburg', 'radius_km': 25, 'posted_since_days': 7, 'limit': 50, 'includeDetails': False})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -122,3 +122,5 @@ Pay per result: $0.60 per 1,000 job postings on the Apify Free plan, less on pai
 - Full details: $1.00 per 1,000. One job enriched with its detail page: the full job description (plain text), the apply link when the job is posted by an external employer site, and whether the poster is a recruiter or a direct employer.
 
 Store page, reviews and full documentation: [Arbeitsagentur Jobs Scraper](https://apify.com/carabain-digital/arbeitsagentur-jobs?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [Arbeitsagentur Jobs Scraper on data.carabaindigital.com](https://data.carabaindigital.com/actors/arbeitsagentur-jobs/)

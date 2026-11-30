@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/legal-reviews").call(run_input={"startUrls": [{"url": "https://www.avvo.com/attorneys/89101-nv-daniel-simon-4283044.html"}, {"url": "https://lawyers.findlaw.com/new-york/brooklyn/shua-gelbstein-NTM5Mjc3OV8x/"}, {"url": "https://www.lawyers.com/arlington/texas/bailey-galyen-attorneys-at-law-300013843-f/"}, {"url": "https://www.martindale.com/organization/bailey-galyen-attorneys-at-law-1297222/arlington-texas-300013843-f/"}], "limit": 50})
+run = client.actor("carabain-digital/legal-reviews").call(run_input={'startUrls': [{'url': 'https://www.avvo.com/attorneys/89101-nv-daniel-simon-4283044.html'}, {'url': 'https://lawyers.findlaw.com/new-york/brooklyn/shua-gelbstein-NTM5Mjc3OV8x/'}, {'url': 'https://www.lawyers.com/arlington/texas/bailey-galyen-attorneys-at-law-300013843-f/'}, {'url': 'https://www.martindale.com/organization/bailey-galyen-attorneys-at-law-1297222/arlington-texas-300013843-f/'}], 'limit': 50})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -116,3 +116,5 @@ Pay per result: from $1.02 per 1,000 reviews on the Apify Free plan, less on pai
 - AI review analysis: $3.00 per 1,000. Sentiment, a score from -1 to 1, topics and a one-line summary for each review with text.
 
 Store page, reviews and full documentation: [Legal Reviews Scraper](https://apify.com/carabain-digital/legal-reviews?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [Legal Reviews Scraper on data.carabaindigital.com](https://data.carabaindigital.com/actors/legal-reviews/)

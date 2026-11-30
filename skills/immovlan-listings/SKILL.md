@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/immovlan-listings").call(run_input={"location": "Gent", "listing_type": "sale", "property_type": "apartment", "limit": 50, "includeDetails": false, "trackHistory": false})
+run = client.actor("carabain-digital/immovlan-listings").call(run_input={'location': 'Gent', 'listing_type': 'sale', 'property_type': 'apartment', 'limit': 50, 'includeDetails': False, 'trackHistory': False})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -140,3 +140,5 @@ Pay per result: $0.50 per 1,000 listings on the Apify Free plan, less on paid pl
 - Price history: $1.00 per 1,000. One listing that already had history in your store, annotated with previous price, price change, status change and a price history series. The first sighting of a listing is free.
 
 Store page, reviews and full documentation: [Immovlan Listings Scraper](https://apify.com/carabain-digital/immovlan-listings?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [Immovlan Listings Scraper on data.carabaindigital.com](https://data.carabaindigital.com/actors/immovlan-listings/)

@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/france-jobs").call(run_input={"keyword": "développeur", "location": "Lyon", "limit": 100})
+run = client.actor("carabain-digital/france-jobs").call(run_input={'keyword': 'développeur', 'location': 'Lyon', 'limit': 100})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -134,3 +134,5 @@ Pay per result: $0.75 per 1,000 job postings on the Apify Free plan, less on pai
 - Full details: $1.00 per 1,000. Opens each job's detail page on Welcome to the Jungle and France Travail: full description, salary, skills and extra fields.
 
 Store page, reviews and full documentation: [France Jobs Scraper](https://apify.com/carabain-digital/france-jobs?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [France Jobs Scraper on data.carabaindigital.com](https://data.carabaindigital.com/actors/france-jobs/)

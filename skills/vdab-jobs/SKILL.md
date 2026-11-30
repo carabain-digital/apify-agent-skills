@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/vdab-jobs").call(run_input={"keyword": "verpleegkundige", "location": "Gent", "radius_km": 25, "posted_since_days": 7, "limit": 50, "includeDetails": false})
+run = client.actor("carabain-digital/vdab-jobs").call(run_input={'keyword': 'verpleegkundige', 'location': 'Gent', 'radius_km': 25, 'posted_since_days': 7, 'limit': 50, 'includeDetails': False})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -120,3 +120,5 @@ Pay per result: $0.95 per 1,000 job postings on the Apify Free plan, less on pai
 - Full details: $1.00 per 1,000. One job enriched with its detail page: the full job description (plain text, including profile and offer), postcode, region, required education, the apply link and the Belgian company number.
 
 Store page, reviews and full documentation: [VDAB Jobs Scraper](https://apify.com/carabain-digital/vdab-jobs?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [VDAB Jobs Scraper on data.carabaindigital.com](https://data.carabaindigital.com/actors/vdab-jobs/)

@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/beauty-reviews").call(run_input={"startUrls": [{"url": "https://booksy.com/en-us/110442_gramercy-best-barbers_barber-shop_30067_new-york-city"}, {"url": "https://www.fresha.com/a/venue-salon-lakeland-5035-south-lakeland-drive-brznh7lm"}, {"url": "https://www.styleseat.com/m/v/leahlang"}, {"url": "https://www.vagaro.com/styledsalonspa"}], "limit": 50})
+run = client.actor("carabain-digital/beauty-reviews").call(run_input={'startUrls': [{'url': 'https://booksy.com/en-us/110442_gramercy-best-barbers_barber-shop_30067_new-york-city'}, {'url': 'https://www.fresha.com/a/venue-salon-lakeland-5035-south-lakeland-drive-brznh7lm'}, {'url': 'https://www.styleseat.com/m/v/leahlang'}, {'url': 'https://www.vagaro.com/styledsalonspa'}], 'limit': 50})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -114,3 +114,5 @@ Pay per result: from $1.68 per 1,000 reviews on the Apify Free plan, less on pai
 - AI review analysis: $3.00 per 1,000. Sentiment, a score from -1 to 1, topics and a one-line summary for each review with text.
 
 Store page, reviews and full documentation: [Beauty & Wellness Reviews Scraper](https://apify.com/carabain-digital/beauty-reviews?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [Beauty & Wellness Reviews Scraper on data.carabaindigital.com](https://data.carabaindigital.com/actors/beauty-reviews/)

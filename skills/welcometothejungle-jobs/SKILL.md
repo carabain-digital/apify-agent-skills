@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/welcometothejungle-jobs").call(run_input={"keyword": "développeur", "location": "Paris", "radius_km": 15, "posted_since_days": 7, "limit": 50, "includeDetails": false})
+run = client.actor("carabain-digital/welcometothejungle-jobs").call(run_input={'keyword': 'développeur', 'location': 'Paris', 'radius_km': 15, 'posted_since_days': 7, 'limit': 50, 'includeDetails': False})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -131,3 +131,5 @@ Pay per result: $0.28 per 1,000 job postings on the Apify Free plan, less on pai
 - Full details: $1.00 per 1,000. One job enriched with its detail page: the full job description and profile (plain text), the apply link of the employer's application system, company website, postcode, coordinates, skills, tools and start date.
 
 Store page, reviews and full documentation: [Welcome to the Jungle Jobs Scraper](https://apify.com/carabain-digital/welcometothejungle-jobs?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [Welcome to the Jungle Jobs Scraper on data.carabaindigital.com](https://data.carabaindigital.com/actors/welcometothejungle-jobs/)

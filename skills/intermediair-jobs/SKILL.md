@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/intermediair-jobs").call(run_input={"keyword": "controller", "location": "Amsterdam", "radius_km": 25, "limit": 500})
+run = client.actor("carabain-digital/intermediair-jobs").call(run_input={'keyword': 'controller', 'location': 'Amsterdam', 'radius_km': 25, 'limit': 500})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -110,3 +110,5 @@ One dataset item per result. Main fields: `posted_at`, `title`, `company`, `loca
 Pay per result: $0.50 per 1,000 job postings on the Apify Free plan, less on paid plans. No subscription; Apify bills the run to the user's account.
 
 Store page, reviews and full documentation: [Intermediair Jobs Scraper](https://apify.com/carabain-digital/intermediair-jobs?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [Intermediair Jobs Scraper on data.carabaindigital.com](https://data.carabaindigital.com/actors/intermediair-jobs/)

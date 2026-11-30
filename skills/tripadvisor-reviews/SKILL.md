@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/tripadvisor-reviews").call(run_input={"url": "https://www.tripadvisor.com/Hotel_Review-g60763-d93450-Reviews-Hyatt_Grand_Central_New_York-New_York_City_New_York.html", "limit": 100})
+run = client.actor("carabain-digital/tripadvisor-reviews").call(run_input={'url': 'https://www.tripadvisor.com/Hotel_Review-g60763-d93450-Reviews-Hyatt_Grand_Central_New_York-New_York_City_New_York.html', 'limit': 100})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -89,3 +89,5 @@ Pay per result: $2.00 per 1,000 reviews on the Apify Free plan, less on paid pla
 - AI review analysis: $3.00 per 1,000. Sentiment, a score from -1 to 1, topics and a one-line summary for each review with text.
 
 Store page, reviews and full documentation: [Tripadvisor Reviews Scraper - Hotels & Restaurants](https://apify.com/carabain-digital/tripadvisor-reviews?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [Tripadvisor Reviews Scraper - Hotels & Restaurants on data.carabaindigital.com](https://data.carabaindigital.com/actors/tripadvisor-reviews/)

@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/2dehands-cars").call(run_input={"make": "BMW", "fuel_type": "diesel", "min_year": 2016, "limit": 200})
+run = client.actor("carabain-digital/2dehands-cars").call(run_input={'make': 'BMW', 'fuel_type': 'diesel', 'min_year': 2016, 'limit': 200})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -174,3 +174,5 @@ Pay per result: $0.80 per 1,000 car listings on the Apify Free plan, less on pai
 - Price history: $1.00 per 1,000. One listing that already had history in your named history store, enriched with first_seen_at, previous_price, price_change, price_change_pct, status_changed and price_history. The first run of a listing is free.
 
 Store page, reviews and full documentation: [2dehands Car Listings Scraper](https://apify.com/carabain-digital/2dehands-cars?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [2dehands Car Listings Scraper on data.carabaindigital.com](https://data.carabaindigital.com/actors/2dehands-cars/)

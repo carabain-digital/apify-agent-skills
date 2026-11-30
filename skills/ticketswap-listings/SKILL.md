@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/ticketswap-listings").call(run_input={"startUrls": ["https://www.ticketswap.com/city/amsterdam/3"], "maxEvents": 10, "limit": 50, "statuses": ["available"]})
+run = client.actor("carabain-digital/ticketswap-listings").call(run_input={'startUrls': ['https://www.ticketswap.com/city/amsterdam/3'], 'maxEvents': 10, 'limit': 50, 'statuses': ['available']})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -119,3 +119,5 @@ One dataset item per result. Main fields: `event_name`, `event_date`, `city`, `t
 Pay per result: $2.00 per 1,000 listings on the Apify Free plan, less on paid plans, plus $0.025 per run start per GB of memory. No subscription; Apify bills the run to the user's account.
 
 Store page, reviews and full documentation: [TicketSwap Listings Scraper](https://apify.com/carabain-digital/ticketswap-listings?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [TicketSwap Listings Scraper on data.carabaindigital.com](https://data.carabaindigital.com/actors/ticketswap-listings/)

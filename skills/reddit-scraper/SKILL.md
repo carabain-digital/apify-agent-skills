@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/reddit-scraper").call(run_input={"searches": ["apify"], "sort": "new", "maxPostCount": 25, "maxComments": 5, "maxItems": 200})
+run = client.actor("carabain-digital/reddit-scraper").call(run_input={'searches': ['apify'], 'sort': 'new', 'maxPostCount': 25, 'maxComments': 5, 'maxItems': 200})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -135,3 +135,5 @@ One dataset item per result. Main fields: `dataType`, `username`, `title`, `body
 Pay per result: $0.90 per 1,000 items on the Apify Free plan, less on paid plans. No subscription; Apify bills the run to the user's account.
 
 Store page, reviews and full documentation: [Reddit Scraper - Posts, Comments, Search](https://apify.com/carabain-digital/reddit-scraper?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [Reddit Scraper - Posts, Comments, Search on data.carabaindigital.com](https://data.carabaindigital.com/actors/reddit-scraper/)

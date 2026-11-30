@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/betcity-odds").call(run_input={"sports": ["football"], "leagues": ["Eredivisie"], "markets": "all", "include_live": false})
+run = client.actor("carabain-digital/betcity-odds").call(run_input={'sports': ['football'], 'leagues': ['Eredivisie'], 'markets': 'all', 'include_live': False})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -108,3 +108,5 @@ One dataset item per result. Main fields: `event_name`, `league`, `start_time`, 
 Pay per result: $1.00 per 1,000 markets on the Apify Free plan, less on paid plans. No subscription; Apify bills the run to the user's account.
 
 Store page, reviews and full documentation: [BetCity Odds Scraper](https://apify.com/carabain-digital/betcity-odds?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [BetCity Odds Scraper on data.carabaindigital.com](https://data.carabaindigital.com/actors/betcity-odds/)

@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/healthcare-reviews").call(run_input={"startUrls": [{"url": "https://www.zocdoc.com/practice/westside-family-medicine-1174"}, {"url": "https://www.healthgrades.com/physician/dr-jonathon-wertz-x5ksw"}, {"url": "https://www.vitals.com/doctors/beth-shubin-stein-epgjil"}, {"url": "https://doctor.webmd.com/doctor/anne-allen-39dc0b60-ef7b-47d0-9893-e7ac395a44db-overview"}], "limit": 50})
+run = client.actor("carabain-digital/healthcare-reviews").call(run_input={'startUrls': [{'url': 'https://www.zocdoc.com/practice/westside-family-medicine-1174'}, {'url': 'https://www.healthgrades.com/physician/dr-jonathon-wertz-x5ksw'}, {'url': 'https://www.vitals.com/doctors/beth-shubin-stein-epgjil'}, {'url': 'https://doctor.webmd.com/doctor/anne-allen-39dc0b60-ef7b-47d0-9893-e7ac395a44db-overview'}], 'limit': 50})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -115,3 +115,5 @@ Pay per result: from $1.68 per 1,000 reviews on the Apify Free plan, less on pai
 - AI review analysis: $3.00 per 1,000. Sentiment, a score from -1 to 1, topics and a one-line summary for each review with text.
 
 Store page, reviews and full documentation: [Healthcare Reviews Scraper](https://apify.com/carabain-digital/healthcare-reviews?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [Healthcare Reviews Scraper on data.carabaindigital.com](https://data.carabaindigital.com/actors/healthcare-reviews/)

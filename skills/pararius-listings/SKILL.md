@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/pararius-listings").call(run_input={"location": "Amsterdam", "listing_type": "rent", "max_price": 2000, "limit": 50})
+run = client.actor("carabain-digital/pararius-listings").call(run_input={'location': 'Amsterdam', 'listing_type': 'rent', 'max_price': 2000, 'limit': 50})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -135,3 +135,5 @@ Pay per result: $1.00 per 1,000 listings on the Apify Free plan, less on paid pl
 - Price history: $1.00 per 1,000. One listing that already had a history in your named store, annotated with previous price, price change and the price/status history.
 
 Store page, reviews and full documentation: [Pararius Listings Scraper](https://apify.com/carabain-digital/pararius-listings?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [Pararius Listings Scraper on data.carabaindigital.com](https://data.carabaindigital.com/actors/pararius-listings/)

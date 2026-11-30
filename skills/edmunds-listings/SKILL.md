@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/edmunds-listings").call(run_input={"location": "90012", "make": "Honda", "model": "CR-V", "condition": "used", "limit": 100})
+run = client.actor("carabain-digital/edmunds-listings").call(run_input={'location': '90012', 'make': 'Honda', 'model': 'CR-V', 'condition': 'used', 'limit': 100})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -176,3 +176,5 @@ Pay per result: $1.00 per 1,000 car listings on the Apify Free plan, less on pai
 - Price history: $1.00 per 1,000. One listing that already had history in your named history store, enriched with first_seen_at, previous_price, price_change, price_change_pct and price_history. The first run of a listing is free.
 
 Store page, reviews and full documentation: [Edmunds Car Listings for Sale](https://apify.com/carabain-digital/edmunds-listings?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [Edmunds Car Listings for Sale on data.carabaindigital.com](https://data.carabaindigital.com/actors/edmunds-listings/)

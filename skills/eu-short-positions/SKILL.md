@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/eu-short-positions").call(run_input={"countries": [], "includeHistory": false})
+run = client.actor("carabain-digital/eu-short-positions").call(run_input={'countries': [], 'includeHistory': False})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -102,3 +102,5 @@ One dataset item per result. Main fields: `country`, `status`, `isin`, `issuer`,
 Pay per result: $2.00 per 1,000 short positions on the Apify Free plan, less on paid plans. No subscription; Apify bills the run to the user's account.
 
 Store page, reviews and full documentation: [EU Short Positions Register](https://apify.com/carabain-digital/eu-short-positions?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [EU Short Positions Register on data.carabaindigital.com](https://data.carabaindigital.com/actors/eu-short-positions/)

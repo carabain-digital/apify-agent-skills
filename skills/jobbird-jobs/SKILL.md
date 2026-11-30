@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/jobbird-jobs").call(run_input={"keyword": "developer", "location": "Utrecht", "radius_km": 15, "limit": 50})
+run = client.actor("carabain-digital/jobbird-jobs").call(run_input={'keyword': 'developer', 'location': 'Utrecht', 'radius_km': 15, 'limit': 50})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -110,3 +110,5 @@ Pay per result: $0.50 per 1,000 job postings on the Apify Free plan, less on pai
 - Full details: $1.00 per 1,000. Opens each job's detail page: full description (plain text), original posting date, apply link, region and salary range when stated.
 
 Store page, reviews and full documentation: [Jobbird Jobs Scraper](https://apify.com/carabain-digital/jobbird-jobs?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [Jobbird Jobs Scraper on data.carabaindigital.com](https://data.carabaindigital.com/actors/jobbird-jobs/)

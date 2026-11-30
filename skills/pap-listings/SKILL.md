@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/pap-listings").call(run_input={"location": "Paris", "listing_type": "sale", "property_type": "apartment", "limit": 100, "includeDetails": false})
+run = client.actor("carabain-digital/pap-listings").call(run_input={'location': 'Paris', 'listing_type': 'sale', 'property_type': 'apartment', 'limit': 100, 'includeDetails': False})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -138,3 +138,5 @@ Pay per result: $1.10 per 1,000 listings on the Apify Free plan, less on paid pl
 - Price history: $1.00 per 1,000. One listing that already had history in your named history store, enriched with first_seen_at, previous_price, price_change, price_change_pct, status_changed and price_history. The first run of a listing is free.
 
 Store page, reviews and full documentation: [PAP.fr Scraper - French Private-Seller Listings](https://apify.com/carabain-digital/pap-listings?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [PAP.fr Scraper - French Private-Seller Listings on data.carabaindigital.com](https://data.carabaindigital.com/actors/pap-listings/)

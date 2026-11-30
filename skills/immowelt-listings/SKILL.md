@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/immowelt-listings").call(run_input={"location": "Hamburg", "listing_type": "rent", "property_type": "apartment", "max_price": 1500, "limit": 100, "includeDetails": false})
+run = client.actor("carabain-digital/immowelt-listings").call(run_input={'location': 'Hamburg', 'listing_type': 'rent', 'property_type': 'apartment', 'max_price': 1500, 'limit': 100, 'includeDetails': False})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -146,3 +146,5 @@ Pay per result: $0.65 per 1,000 listings on the Apify Free plan, less on paid pl
 - Price history: $1.00 per 1,000. One listing that already had history in your named history store, enriched with first_seen_at, previous_price, price_change, price_change_pct, status_changed and price_history. The first run of a listing is free.
 
 Store page, reviews and full documentation: [Immowelt Scraper - German Property Listings](https://apify.com/carabain-digital/immowelt-listings?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [Immowelt Scraper - German Property Listings on data.carabaindigital.com](https://data.carabaindigital.com/actors/immowelt-listings/)

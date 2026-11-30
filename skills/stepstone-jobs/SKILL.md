@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/stepstone-jobs").call(run_input={"keyword": "Softwareentwickler", "location": "Berlin", "radius_km": 30, "limit": 50})
+run = client.actor("carabain-digital/stepstone-jobs").call(run_input={'keyword': 'Softwareentwickler', 'location': 'Berlin', 'radius_km': 30, 'limit': 50})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -111,3 +111,5 @@ Pay per result: $0.95 per 1,000 job postings on the Apify Free plan, less on pai
 - Full details: $2.00 per 1,000. Opens each job's detail page: full description (plain text), employment type, exact posting and valid-through dates.
 
 Store page, reviews and full documentation: [StepStone Jobs Scraper](https://apify.com/carabain-digital/stepstone-jobs?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [StepStone Jobs Scraper on data.carabaindigital.com](https://data.carabaindigital.com/actors/stepstone-jobs/)

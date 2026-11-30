@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/home-services-reviews").call(run_input={"startUrls": [{"url": "https://www.angi.com/companylist/us/in/indianapolis-indiana/well-done-handyman-and-home-renovations-reviews-451158.htm"}, {"url": "https://www.thumbtack.com/ca/san-francisco/handyman/be-james-team/service/485225739830198305"}, {"url": "https://nextdoor.com/pages/707-plumbers-santa-rosa-ca/"}, {"url": "https://www.bbb.org/us/tx/austin/profile/job-listing-service/indeed-0825-1000101793/customer-reviews"}], "limit": 50})
+run = client.actor("carabain-digital/home-services-reviews").call(run_input={'startUrls': [{'url': 'https://www.angi.com/companylist/us/in/indianapolis-indiana/well-done-handyman-and-home-renovations-reviews-451158.htm'}, {'url': 'https://www.thumbtack.com/ca/san-francisco/handyman/be-james-team/service/485225739830198305'}, {'url': 'https://nextdoor.com/pages/707-plumbers-santa-rosa-ca/'}, {'url': 'https://www.bbb.org/us/tx/austin/profile/job-listing-service/indeed-0825-1000101793/customer-reviews'}], 'limit': 50})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -113,3 +113,5 @@ Pay per result: from $2.28 per 1,000 reviews on the Apify Free plan, less on pai
 - AI review analysis: $3.00 per 1,000. Sentiment, a score from -1 to 1, topics and a one-line summary for each review with text.
 
 Store page, reviews and full documentation: [Home Services Reviews Scraper](https://apify.com/carabain-digital/home-services-reviews?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [Home Services Reviews Scraper on data.carabaindigital.com](https://data.carabaindigital.com/actors/home-services-reviews/)

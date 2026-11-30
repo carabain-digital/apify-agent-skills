@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/website-reviews-scraper").call(run_input={"url": "https://www.brooklinen.com", "limit": 100})
+run = client.actor("carabain-digital/website-reviews-scraper").call(run_input={'url': 'https://www.brooklinen.com', 'limit': 100})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -92,3 +92,5 @@ Pay per result: $1.00 per 1,000 reviews on the Apify Free plan, less on paid pla
 - AI review analysis: $3.00 per 1,000. Sentiment, a score from -1 to 1, topics and a one-line summary for each review with text.
 
 Store page, reviews and full documentation: [Website Reviews Scraper](https://apify.com/carabain-digital/website-reviews-scraper?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [Website Reviews Scraper on data.carabaindigital.com](https://data.carabaindigital.com/actors/website-reviews-scraper/)

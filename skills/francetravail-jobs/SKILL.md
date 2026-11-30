@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/francetravail-jobs").call(run_input={"keyword": "infirmier", "location": "Paris", "radius_km": 20, "posted_since_days": 7, "limit": 100, "includeDetails": false})
+run = client.actor("carabain-digital/francetravail-jobs").call(run_input={'keyword': 'infirmier', 'location': 'Paris', 'radius_km': 20, 'posted_since_days': 7, 'limit': 100, 'includeDetails': False})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -130,3 +130,5 @@ Pay per result: $0.50 per 1,000 job postings on the Apify Free plan, less on pai
 - Full details: $1.00 per 1,000. One job enriched with its detail: the full job description, salary (parsed and as text), ROME occupation, experience, training, skills, company website, working hours and last-modified date.
 
 Store page, reviews and full documentation: [France Travail Jobs Scraper](https://apify.com/carabain-digital/francetravail-jobs?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [France Travail Jobs Scraper on data.carabaindigital.com](https://data.carabaindigital.com/actors/francetravail-jobs/)

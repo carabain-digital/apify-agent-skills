@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/bbb-scraper").call(run_input={"searchTerms": ["roofing"], "locations": ["Denver, CO"], "accreditedOnly": true, "includeDetails": true, "maxItems": 100})
+run = client.actor("carabain-digital/bbb-scraper").call(run_input={'searchTerms': ['roofing'], 'locations': ['Denver, CO'], 'accreditedOnly': True, 'includeDetails': True, 'maxItems': 100})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -150,3 +150,5 @@ Pay per result: $2.50 per 1,000 businesss on the Apify Free plan, less on paid p
 - Complaint: $1.50 per 1,000. One BBB complaint against a business: type, status, date, text and the replies of business and customer.
 
 Store page, reviews and full documentation: [BBB Scraper - Leads, Ratings, Reviews, Complaints](https://apify.com/carabain-digital/bbb-scraper?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [BBB Scraper - Leads, Ratings, Reviews, Complaints on data.carabaindigital.com](https://data.carabaindigital.com/actors/bbb-scraper/)

@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/zimmo-listings").call(run_input={"location": "Antwerpen", "listing_type": "rent", "property_type": "apartment", "max_price": 1500, "limit": 100})
+run = client.actor("carabain-digital/zimmo-listings").call(run_input={'location': 'Antwerpen', 'listing_type': 'rent', 'property_type': 'apartment', 'max_price': 1500, 'limit': 100})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -135,3 +135,5 @@ Pay per result: $0.50 per 1,000 listings on the Apify Free plan, less on paid pl
 - Price history: $1.00 per 1,000. One listing that already had history in your named history store, enriched with first_seen_at, previous_price, price_change, price_change_pct, status_changed and price_history. The first run of a listing is free.
 
 Store page, reviews and full documentation: [Zimmo Listings Scraper](https://apify.com/carabain-digital/zimmo-listings?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [Zimmo Listings Scraper on data.carabaindigital.com](https://data.carabaindigital.com/actors/zimmo-listings/)

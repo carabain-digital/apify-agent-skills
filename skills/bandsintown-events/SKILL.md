@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/bandsintown-events").call(run_input={"artists": ["Usher"], "limit": 100, "includeDetails": true})
+run = client.actor("carabain-digital/bandsintown-events").call(run_input={'artists': ['Usher'], 'limit': 100, 'includeDetails': True})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -117,3 +117,5 @@ Pay per result: $3.00 per 1,000 events on the Apify Free plan, less on paid plan
 - Full details: $1.00 per 1,000. One event enriched from its event page: street address, postcode, venue link, full lineup, free-admission flag and ticket sellers.
 
 Store page, reviews and full documentation: [Bandsintown Events Scraper](https://apify.com/carabain-digital/bandsintown-events?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [Bandsintown Events Scraper on data.carabaindigital.com](https://data.carabaindigital.com/actors/bandsintown-events/)

@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/bringatrailer-listings").call(run_input={"auction_status": "completed", "make": "Porsche", "model": "911", "min_year": 1990, "limit": 200})
+run = client.actor("carabain-digital/bringatrailer-listings").call(run_input={'auction_status': 'completed', 'make': 'Porsche', 'model': '911', 'min_year': 1990, 'limit': 200})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -164,3 +164,5 @@ Pay per result: $4.25 per 1,000 auctions on the Apify Free plan, less on paid pl
 - Price history: $1.00 per 1,000. One listing that already had history in your named history store, enriched with first_seen_at, previous_price, price_change, price_change_pct and price_history. The first run of a listing is free.
 
 Store page, reviews and full documentation: [Bring a Trailer Auctions Scraper](https://apify.com/carabain-digital/bringatrailer-listings?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [Bring a Trailer Auctions Scraper on data.carabaindigital.com](https://data.carabaindigital.com/actors/bringatrailer-listings/)

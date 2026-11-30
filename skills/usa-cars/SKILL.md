@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/usa-cars").call(run_input={"make": "Toyota", "model": "Camry", "condition": "used", "max_price": 25000, "location": "90001", "radius_miles": 50, "limit": 100})
+run = client.actor("carabain-digital/usa-cars").call(run_input={'make': 'Toyota', 'model': 'Camry', 'condition': 'used', 'max_price': 25000, 'location': '90001', 'radius_miles': 50, 'limit': 100})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -259,3 +259,5 @@ Pay per result: $1.00 per 1,000 listings on the Apify Free plan, less on paid pl
 - Price history: $1.00 per 1,000. One listing that already had a history in your named store, annotated with previous price, price change and the price history. The first run of a listing is free.
 
 Store page, reviews and full documentation: [USA Car Listings Scraper](https://apify.com/carabain-digital/usa-cars?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [USA Car Listings Scraper on data.carabaindigital.com](https://data.carabaindigital.com/actors/usa-cars/)

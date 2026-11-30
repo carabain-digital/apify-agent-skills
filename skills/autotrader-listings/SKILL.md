@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/autotrader-listings").call(run_input={"make": "Toyota", "model": "Camry", "condition": "used", "min_year": 2018, "max_year": 2023, "min_price": 10000, "max_price": 30000, "max_mileage": 80000, "location": "10001", "radius_km": 160, "limit": 200})
+run = client.actor("carabain-digital/autotrader-listings").call(run_input={'make': 'Toyota', 'model': 'Camry', 'condition': 'used', 'min_year': 2018, 'max_year': 2023, 'min_price': 10000, 'max_price': 30000, 'max_mileage': 80000, 'location': '10001', 'radius_km': 160, 'limit': 200})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -181,3 +181,5 @@ Pay per result: $1.00 per 1,000 car listings on the Apify Free plan, less on pai
 - Price history: $1.00 per 1,000. One car listing that already had history in your named history store, enriched with first_seen_at, previous_price, price_change, price_change_pct, status_changed and price_history. The first run of a listing is free.
 
 Store page, reviews and full documentation: [Autotrader Car Listings Scraper](https://apify.com/carabain-digital/autotrader-listings?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [Autotrader Car Listings Scraper on data.carabaindigital.com](https://data.carabaindigital.com/actors/autotrader-listings/)

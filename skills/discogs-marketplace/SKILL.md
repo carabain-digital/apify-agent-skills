@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/discogs-marketplace").call(run_input={"start_urls": [{"url": "https://www.discogs.com/release/249504-Rick-Astley-Never-Gonna-Give-You-Up"}], "sort": "price_asc", "limit": 100})
+run = client.actor("carabain-digital/discogs-marketplace").call(run_input={'start_urls': [{'url': 'https://www.discogs.com/release/249504-Rick-Astley-Never-Gonna-Give-You-Up'}], 'sort': 'price_asc', 'limit': 100})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -134,3 +134,5 @@ One dataset item per result. Main fields: `title`, `price`, `currency`, `convert
 Pay per result: $1.50 per 1,000 marketplace listings on the Apify Free plan, less on paid plans. No subscription; Apify bills the run to the user's account.
 
 Store page, reviews and full documentation: [Discogs Marketplace Scraper](https://apify.com/carabain-digital/discogs-marketplace?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [Discogs Marketplace Scraper on data.carabaindigital.com](https://data.carabaindigital.com/actors/discogs-marketplace/)

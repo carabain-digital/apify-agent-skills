@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/travel-reviews").call(run_input={"startUrls": [{"url": "https://www.expedia.com/New-York-Hotels-New-York-Marriott-Marquis.h15838.Hotel-Information"}, {"url": "https://www.hotels.com/ho116628/the-lodge-hotel-putney-london-united-kingdom/"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g60763-d93450-Reviews-Hyatt_Grand_Central_New_York-New_York_City_New_York.html"}], "limit": 50})
+run = client.actor("carabain-digital/travel-reviews").call(run_input={'startUrls': [{'url': 'https://www.expedia.com/New-York-Hotels-New-York-Marriott-Marquis.h15838.Hotel-Information'}, {'url': 'https://www.hotels.com/ho116628/the-lodge-hotel-putney-london-united-kingdom/'}, {'url': 'https://www.tripadvisor.com/Hotel_Review-g60763-d93450-Reviews-Hyatt_Grand_Central_New_York-New_York_City_New_York.html'}], 'limit': 50})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -110,3 +110,5 @@ Pay per result: from $2.40 per 1,000 reviews on the Apify Free plan, less on pai
 - AI review analysis: $3.00 per 1,000. Sentiment, a score from -1 to 1, topics and a one-line summary for each review with text.
 
 Store page, reviews and full documentation: [Travel Reviews Scraper](https://apify.com/carabain-digital/travel-reviews?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [Travel Reviews Scraper on data.carabaindigital.com](https://data.carabaindigital.com/actors/travel-reviews/)

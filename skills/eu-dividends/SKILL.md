@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/eu-dividends").call(run_input={"isins": ["NL0010273215", "GB00BP6MXD84", "GB00BVZK7T90", "NL0011821202", "NL0000009165", "NL0011794037", "NL0000009538"], "from_date": "2020-01-01", "includeSplits": true, "includeForecasts": true})
+run = client.actor("carabain-digital/eu-dividends").call(run_input={'isins': ['NL0010273215', 'GB00BP6MXD84', 'GB00BVZK7T90', 'NL0011821202', 'NL0000009165', 'NL0011794037', 'NL0000009538'], 'from_date': '2020-01-01', 'includeSplits': True, 'includeForecasts': True})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -121,3 +121,5 @@ One dataset item per result. Main fields: `isin`, `name`, `event`, `status`, `di
 Pay per result: $1.00 per 1,000 dividend or splits on the Apify Free plan, less on paid plans. No subscription; Apify bills the run to the user's account.
 
 Store page, reviews and full documentation: [EU Dividends & Splits by ISIN](https://apify.com/carabain-digital/eu-dividends?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [EU Dividends & Splits by ISIN on data.carabaindigital.com](https://data.carabaindigital.com/actors/eu-dividends/)

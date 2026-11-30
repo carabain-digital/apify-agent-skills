@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/benelux-fund-prices").call(run_input={"providers": ["nn_nl", "asr", "zwitserleven", "reaal", "allianz_nl", "scildon", "brandnewday", "befrank", "achmea"], "mode": "latest"})
+run = client.actor("carabain-digital/benelux-fund-prices").call(run_input={'providers': ['nn_nl', 'asr', 'zwitserleven', 'reaal', 'allianz_nl', 'scildon', 'brandnewday', 'befrank', 'achmea'], 'mode': 'latest'})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -119,3 +119,5 @@ One dataset item per result. Main fields: `provider`, `fund_name`, `isin`, `date
 Pay per result: $0.50 per 1,000 fund prices on the Apify Free plan, less on paid plans. No subscription; Apify bills the run to the user's account.
 
 Store page, reviews and full documentation: [Benelux Fund Prices](https://apify.com/carabain-digital/benelux-fund-prices?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [Benelux Fund Prices on data.carabaindigital.com](https://data.carabaindigital.com/actors/benelux-fund-prices/)

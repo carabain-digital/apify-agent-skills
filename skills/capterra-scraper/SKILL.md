@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/capterra-scraper").call(run_input={"categories": ["CRM"], "includeDetails": true, "maxItems": 200})
+run = client.actor("carabain-digital/capterra-scraper").call(run_input={'categories': ['CRM'], 'includeDetails': True, 'maxItems': 200})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -143,3 +143,5 @@ Pay per result: $2.50 per 1,000 products on the Apify Free plan, less on paid pl
 - User review: $1.00 per 1,000. One Capterra user review of a product: ratings, title, text, pros, cons, date, reviewer and the vendor's reply.
 
 Store page, reviews and full documentation: [Capterra Scraper - Software, Pricing, Reviews](https://apify.com/carabain-digital/capterra-scraper?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [Capterra Scraper - Software, Pricing, Reviews on data.carabaindigital.com](https://data.carabaindigital.com/actors/capterra-scraper/)

@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/belgium-real-estate").call(run_input={"location": "Gent", "listing_type": "sale", "property_type": "apartment", "limit": 100})
+run = client.actor("carabain-digital/belgium-real-estate").call(run_input={'location': 'Gent', 'listing_type': 'sale', 'property_type': 'apartment', 'limit': 100})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -153,3 +153,5 @@ Pay per result: $0.80 per 1,000 listings on the Apify Free plan, less on paid pl
 - Price history: $1.00 per 1,000. One listing that already had a history in your named store, annotated with previous price, price change and the price/status history. The first run of a listing is free.
 
 Store page, reviews and full documentation: [Belgium Real Estate Scraper](https://apify.com/carabain-digital/belgium-real-estate?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [Belgium Real Estate Scraper on data.carabaindigital.com](https://data.carabaindigital.com/actors/belgium-real-estate/)

@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/netherlands-surebets").call(run_input={"sports": ["football", "tennis", "basketball"], "hours_ahead": 48})
+run = client.actor("carabain-digital/netherlands-surebets").call(run_input={'sports': ['football', 'tennis', 'basketball'], 'hours_ahead': 48})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -114,3 +114,5 @@ One dataset item per result. Main fields: `event_name`, `start_time`, `market_ty
 Pay per result: $5.00 per 1,000 surebets on the Apify Free plan, less on paid plans. No subscription; Apify bills the run to the user's account.
 
 Store page, reviews and full documentation: [Netherlands Surebets Finder](https://apify.com/carabain-digital/netherlands-surebets?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [Netherlands Surebets Finder on data.carabaindigital.com](https://data.carabaindigital.com/actors/netherlands-surebets/)

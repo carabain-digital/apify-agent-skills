@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/website-screenshot-pdf").call(run_input={"startUrls": [{"url": "https://www.capterra.com/customer-relationship-management-software/"}, {"url": "https://www.bbc.com/news"}, {"url": "https://www.g2.com/categories/crm"}], "format": "png", "fullPage": true})
+run = client.actor("carabain-digital/website-screenshot-pdf").call(run_input={'startUrls': [{'url': 'https://www.capterra.com/customer-relationship-management-software/'}, {'url': 'https://www.bbc.com/news'}, {'url': 'https://www.g2.com/categories/crm'}], 'format': 'png', 'fullPage': True})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -123,3 +123,5 @@ Pay per result: $5.00 per 1,000 captured pages on the Apify Free plan, less on p
 - Unblocked page (residential IP): $5.00 per 1,000. One page that was loaded through a residential IP: a page that blocked the direct load (Cloudflare, DataDome, HTTP 403/429), or every page with Capture from country. Charged only when the capture succeeded.
 
 Store page, reviews and full documentation: [Website Screenshot & PDF - Full Page, Any Site](https://apify.com/carabain-digital/website-screenshot-pdf?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [Website Screenshot & PDF - Full Page, Any Site on data.carabaindigital.com](https://data.carabaindigital.com/actors/website-screenshot-pdf/)

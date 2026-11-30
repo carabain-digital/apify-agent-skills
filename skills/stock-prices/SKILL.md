@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/stock-prices").call(run_input={"symbols": ["AAPL", "MSFT", "NVDA", "GOOGL", "AMZN", "META", "TSLA"], "interval": "1d", "technicalIndicators": true})
+run = client.actor("carabain-digital/stock-prices").call(run_input={'symbols': ['AAPL', 'MSFT', 'NVDA', 'GOOGL', 'AMZN', 'META', 'TSLA'], 'interval': '1d', 'technicalIndicators': True})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -139,3 +139,5 @@ Pay per result: $0.30 per 1,000 price bars on the Apify Free plan, less on paid 
 - Technical indicators: $0.30 per 1,000. One price bar enriched with SMA 20/50/200, EMA 12/26, RSI 14, MACD, Bollinger bands, ATR 14, pivot points with R1-R3 and S1-S3, and swing-point support and resistance levels. Only bars with at least one value are charged.
 
 Store page, reviews and full documentation: [Stock Price History & Technical Indicators](https://apify.com/carabain-digital/stock-prices?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [Stock Price History & Technical Indicators on data.carabaindigital.com](https://data.carabaindigital.com/actors/stock-prices/)

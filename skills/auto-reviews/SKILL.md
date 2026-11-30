@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/auto-reviews").call(run_input={"startUrls": [{"url": "https://www.cargurus.com/Cars/m-Right-Toyota-sp339876"}, {"url": "https://www.cars.com/dealers/616/toyota-on-western/"}, {"url": "https://www.dealerrater.com/dealer/Westbury-Toyota-dealer-reviews-14794/"}, {"url": "https://www.edmunds.com/dealerships/all/california/santa-monica/toyotasantamonica_20210/"}], "limit": 50})
+run = client.actor("carabain-digital/auto-reviews").call(run_input={'startUrls': [{'url': 'https://www.cargurus.com/Cars/m-Right-Toyota-sp339876'}, {'url': 'https://www.cars.com/dealers/616/toyota-on-western/'}, {'url': 'https://www.dealerrater.com/dealer/Westbury-Toyota-dealer-reviews-14794/'}, {'url': 'https://www.edmunds.com/dealerships/all/california/santa-monica/toyotasantamonica_20210/'}], 'limit': 50})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -112,3 +112,5 @@ Pay per result: from $2.40 per 1,000 reviews on the Apify Free plan, less on pai
 - AI review analysis: $3.00 per 1,000. Sentiment, a score from -1 to 1, topics and a one-line summary for each review with text.
 
 Store page, reviews and full documentation: [Auto Reviews Scraper](https://apify.com/carabain-digital/auto-reviews?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [Auto Reviews Scraper on data.carabaindigital.com](https://data.carabaindigital.com/actors/auto-reviews/)

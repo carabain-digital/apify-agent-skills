@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/carsandbids-listings").call(run_input={"auction_status": "live", "limit": 100})
+run = client.actor("carabain-digital/carsandbids-listings").call(run_input={'auction_status': 'live', 'limit': 100})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -172,3 +172,5 @@ Pay per result: $4.75 per 1,000 car auctions on the Apify Free plan, less on pai
 - Price history: $1.00 per 1,000. One auction that already had history in your named history store, enriched with first_seen_at, previous_price, price_change, price_change_pct, status_changed and price_history. The first run of an auction is free.
 
 Store page, reviews and full documentation: [Cars & Bids Auction Scraper](https://apify.com/carabain-digital/carsandbids-listings?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [Cars & Bids Auction Scraper on data.carabaindigital.com](https://data.carabaindigital.com/actors/carsandbids-listings/)

@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/g2-scraper").call(run_input={"categories": ["crm"], "includeDetails": true, "maxItems": 200})
+run = client.actor("carabain-digital/g2-scraper").call(run_input={'categories': ['crm'], 'includeDetails': True, 'maxItems': 200})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -124,3 +124,5 @@ Pay per result: $2.50 per 1,000 products on the Apify Free plan, less on paid pl
 - User review: $2.00 per 1,000. One G2 user review of a product: rating, title, full text, date, author and the vendor's reply.
 
 Store page, reviews and full documentation: [G2 Scraper - Software Products, Ratings, Reviews](https://apify.com/carabain-digital/g2-scraper?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [G2 Scraper - Software Products, Ratings, Reviews on data.carabaindigital.com](https://data.carabaindigital.com/actors/g2-scraper/)

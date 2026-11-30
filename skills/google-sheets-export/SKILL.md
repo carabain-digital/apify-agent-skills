@@ -30,7 +30,7 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("carabain-digital/google-sheets-export").call(run_input={"datasetId": "MYsSEJZcfvwhcDzhC", "spreadsheet": "https://docs.google.com/spreadsheets/d/1dHj8fy3dQYtPf37NiTl1qj-YqwCzb3jcNLrkpzqIYRI/edit", "sheetName": "Sheet1", "mode": "replace"})
+run = client.actor("carabain-digital/google-sheets-export").call(run_input={'datasetId': 'MYsSEJZcfvwhcDzhC', 'spreadsheet': 'https://docs.google.com/spreadsheets/d/1dHj8fy3dQYtPf37NiTl1qj-YqwCzb3jcNLrkpzqIYRI/edit', 'sheetName': 'Sheet1', 'mode': 'replace'})
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 ```
 
@@ -92,3 +92,5 @@ One dataset item per result. Main fields: `sheet`, `row`, `exportedAt`.
 Pay per result: $0.30 per 1,000 exported rows on the Apify Free plan, less on paid plans. No subscription; Apify bills the run to the user's account.
 
 Store page, reviews and full documentation: [Google Sheets Export - Any Dataset to Sheets](https://apify.com/carabain-digital/google-sheets-export?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [Google Sheets Export - Any Dataset to Sheets on data.carabaindigital.com](https://data.carabaindigital.com/actors/google-sheets-export/)
