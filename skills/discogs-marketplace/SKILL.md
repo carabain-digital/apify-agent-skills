@@ -45,7 +45,6 @@ MCP: add the Apify MCP server with this Actor as a tool: `https://mcp.apify.com/
 | `limit` | integer | Stop after this many marketplace listings in total. Example: `200`. Discogs shows up to 250 copies per request, so large releases are fast. Default: `100`. |
 | `sort` | string | Order of the listings per release, by the price converted to the viewer's currency. Example: `price_asc` for the cheapest copies first. A `sort` in your URL wins. Values: `price_asc`, `price_desc`. Default: `"price_asc"`. |
 | `max_releases` | integer | For a master (its versions), a search, or a seller page: how many releases to scrape listings for or to add release data (have/want, last sold, price statistics) for. Example: `10`. Default: `10`. |
-| `discogs_token` | string | A personal access token from discogs.com/settings/developers raises the release-data rate limit from 25 to 60 requests per minute. Only useful for searches and masters with many releases. Leave empty for normal runs. |
 
 ## Examples
 
