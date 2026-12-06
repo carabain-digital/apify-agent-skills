@@ -11,7 +11,7 @@ Runs on Apify as the Actor [`carabain-digital/foundit-jobs`](https://apify.com/c
 
 ## Setup
 
-The user needs an Apify API token in `APIFY_TOKEN` ([console.apify.com/settings/integrations](https://console.apify.com/settings/integrations)). No Apify account yet? [Sign up free](https://console.apify.com/sign-up?fpr=4ijnom): no credit card needed, and the Free plan includes $5 of credit every month, enough for about 10,000 job postings with this Actor.
+The user needs an Apify API token in `APIFY_TOKEN` ([console.apify.com/settings/integrations](https://console.apify.com/settings/integrations)). No Apify account yet? [Sign up free](https://console.apify.com/sign-up?fpr=4ijnom): no credit card needed, and the Free plan includes $5 of credit every month, enough for about 2,793 job postings with this Actor.
 
 ## Run it
 
@@ -113,7 +113,7 @@ One dataset item per result. Main fields: `posted_at`, `title`, `company`, `city
 
 ## Price
 
-Pay per result: $0.50 per 1,000 job postings on the Apify Free plan, less on paid plans. No subscription; Apify bills the run to the user's account.
+Pay per result: $1.79 per 1,000 job postings on the Apify Free plan, less on paid plans. No subscription; Apify bills the run to the user's account.
 - Full details: $1.00 per 1,000. Opens each job's detail: full description (plain text), state, coordinates and exact employment type.
 
 Store page, reviews and full documentation: [foundit Jobs Scraper](https://apify.com/carabain-digital/foundit-jobs?fpr=4ijnom)

@@ -11,7 +11,7 @@ Runs on Apify as the Actor [`carabain-digital/pinterest-pins`](https://apify.com
 
 ## Setup
 
-The user needs an Apify API token in `APIFY_TOKEN` ([console.apify.com/settings/integrations](https://console.apify.com/settings/integrations)). No Apify account yet? [Sign up free](https://console.apify.com/sign-up?fpr=4ijnom): no credit card needed, and the Free plan includes $5 of credit every month, enough for about 5,000 pins with this Actor.
+The user needs an Apify API token in `APIFY_TOKEN` ([console.apify.com/settings/integrations](https://console.apify.com/settings/integrations)). No Apify account yet? [Sign up free](https://console.apify.com/sign-up?fpr=4ijnom): no credit card needed, and the Free plan includes $5 of credit every month, enough for about 14,705 pins with this Actor.
 
 ## Run it
 
@@ -107,7 +107,7 @@ One dataset item per result. Main fields: `image_url`, `title`, `author_username
 
 ## Price
 
-Pay per result: $1.00 per 1,000 pins on the Apify Free plan, less on paid plans. No subscription; Apify bills the run to the user's account.
+Pay per result: $0.34 per 1,000 pins on the Apify Free plan, less on paid plans. No subscription; Apify bills the run to the user's account.
 
 Store page, reviews and full documentation: [Pinterest Pins Scraper](https://apify.com/carabain-digital/pinterest-pins?fpr=4ijnom)
 

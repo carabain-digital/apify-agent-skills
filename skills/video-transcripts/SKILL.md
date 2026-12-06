@@ -11,7 +11,7 @@ Runs on Apify as the Actor [`carabain-digital/video-transcripts`](https://apify.
 
 ## Setup
 
-The user needs an Apify API token in `APIFY_TOKEN` ([console.apify.com/settings/integrations](https://console.apify.com/settings/integrations)). No Apify account yet? [Sign up free](https://console.apify.com/sign-up?fpr=4ijnom): no credit card needed, and the Free plan includes $5 of credit every month, enough for about 1,666 videos with this Actor.
+The user needs an Apify API token in `APIFY_TOKEN` ([console.apify.com/settings/integrations](https://console.apify.com/settings/integrations)). No Apify account yet? [Sign up free](https://console.apify.com/sign-up?fpr=4ijnom): no credit card needed, and the Free plan includes $5 of credit every month, enough for about 1,010 videos with this Actor.
 
 ## Run it
 
@@ -99,7 +99,7 @@ One dataset item per result. Main fields: `author`, `platform`, `published_at`, 
 
 ## Price
 
-Pay per result: $3.00 per 1,000 videos on the Apify Free plan, less on paid plans. No subscription; Apify bills the run to the user's account.
+Pay per result: $4.95 per 1,000 videos on the Apify Free plan, less on paid plans. No subscription; Apify bills the run to the user's account.
 - AI transcription: $6.00 per 1,000. Charged per started minute of audio the AI transcribed (videos without captions). A 45-second Reel is one minute; with timestamps a minute counts twice.
 
 Store page, reviews and full documentation: [TikTok & Instagram Reels Transcript Scraper](https://apify.com/carabain-digital/video-transcripts?fpr=4ijnom)

@@ -11,7 +11,7 @@ Runs on Apify as the Actor [`carabain-digital/tiktok-top-ads`](https://apify.com
 
 ## Setup
 
-The user needs an Apify API token in `APIFY_TOKEN` ([console.apify.com/settings/integrations](https://console.apify.com/settings/integrations)). No Apify account yet? [Sign up free](https://console.apify.com/sign-up?fpr=4ijnom): no credit card needed, and the Free plan includes $5 of credit every month, enough for about 6,250 top ads with this Actor.
+The user needs an Apify API token in `APIFY_TOKEN` ([console.apify.com/settings/integrations](https://console.apify.com/settings/integrations)). No Apify account yet? [Sign up free](https://console.apify.com/sign-up?fpr=4ijnom): no credit card needed, and the Free plan includes $5 of credit every month, enough for about 5,555 top ads with this Actor.
 
 ## Run it
 
@@ -122,7 +122,7 @@ One dataset item per result. Main fields: `title`, `industry`, `objective`, `ctr
 
 ## Price
 
-Pay per result: $0.80 per 1,000 top ads on the Apify Free plan, less on paid plans. No subscription; Apify bills the run to the user's account.
+Pay per result: $0.90 per 1,000 top ads on the Apify Free plan, less on paid plans. No subscription; Apify bills the run to the user's account.
 - Full details: $1.00 per 1,000. One ad enriched with its detail: comments, shares, countries it ran in, landing page, creative tool, voice-over flag, keywords, pattern labels and highlight text.
 
 Store page, reviews and full documentation: [TikTok Top Ads Scraper](https://apify.com/carabain-digital/tiktok-top-ads?fpr=4ijnom)

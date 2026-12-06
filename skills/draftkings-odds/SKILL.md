@@ -11,7 +11,7 @@ Runs on Apify as the Actor [`carabain-digital/draftkings-odds`](https://apify.co
 
 ## Setup
 
-The user needs an Apify API token in `APIFY_TOKEN` ([console.apify.com/settings/integrations](https://console.apify.com/settings/integrations)). No Apify account yet? [Sign up free](https://console.apify.com/sign-up?fpr=4ijnom): no credit card needed, and the Free plan includes $5 of credit every month, enough for about 5,000 market lines with this Actor.
+The user needs an Apify API token in `APIFY_TOKEN` ([console.apify.com/settings/integrations](https://console.apify.com/settings/integrations)). No Apify account yet? [Sign up free](https://console.apify.com/sign-up?fpr=4ijnom): no credit card needed, and the Free plan includes $5 of credit every month, enough for about 1,858 market lines with this Actor.
 
 ## Run it
 
@@ -121,7 +121,7 @@ One dataset item per result. Main fields: `event_name`, `league`, `start_time`, 
 
 ## Price
 
-Pay per result: $1.00 per 1,000 market lines on the Apify Free plan, less on paid plans. No subscription; Apify bills the run to the user's account.
+Pay per result: $2.69 per 1,000 market lines on the Apify Free plan, less on paid plans. No subscription; Apify bills the run to the user's account.
 
 Store page, reviews and full documentation: [DraftKings Odds Scraper](https://apify.com/carabain-digital/draftkings-odds?fpr=4ijnom)
 

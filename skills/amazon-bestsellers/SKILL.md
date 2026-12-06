@@ -11,7 +11,7 @@ Runs on Apify as the Actor [`carabain-digital/amazon-bestsellers`](https://apify
 
 ## Setup
 
-The user needs an Apify API token in `APIFY_TOKEN` ([console.apify.com/settings/integrations](https://console.apify.com/settings/integrations)). No Apify account yet? [Sign up free](https://console.apify.com/sign-up?fpr=4ijnom): no credit card needed, and the Free plan includes $5 of credit every month, enough for about 10,000 product in a lists with this Actor.
+The user needs an Apify API token in `APIFY_TOKEN` ([console.apify.com/settings/integrations](https://console.apify.com/settings/integrations)). No Apify account yet? [Sign up free](https://console.apify.com/sign-up?fpr=4ijnom): no credit card needed, and the Free plan includes $5 of credit every month, enough for about 5,555 product in a lists with this Actor.
 
 ## Run it
 
@@ -102,7 +102,7 @@ One dataset item per result. Main fields: `rank`, `title`, `price`, `price_curre
 
 ## Price
 
-Pay per result: $0.50 per 1,000 product in a lists on the Apify Free plan, less on paid plans. No subscription; Apify bills the run to the user's account.
+Pay per result: $0.90 per 1,000 product in a lists on the Apify Free plan, less on paid plans. No subscription; Apify bills the run to the user's account.
 
 Store page, reviews and full documentation: [Amazon Best Sellers Scraper](https://apify.com/carabain-digital/amazon-bestsellers?fpr=4ijnom)
 

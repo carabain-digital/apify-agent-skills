@@ -11,7 +11,7 @@ Runs on Apify as the Actor [`carabain-digital/google-ads-transparency`](https://
 
 ## Setup
 
-The user needs an Apify API token in `APIFY_TOKEN` ([console.apify.com/settings/integrations](https://console.apify.com/settings/integrations)). No Apify account yet? [Sign up free](https://console.apify.com/sign-up?fpr=4ijnom): no credit card needed, and the Free plan includes $5 of credit every month, enough for about 12,500 ads with this Actor.
+The user needs an Apify API token in `APIFY_TOKEN` ([console.apify.com/settings/integrations](https://console.apify.com/settings/integrations)). No Apify account yet? [Sign up free](https://console.apify.com/sign-up?fpr=4ijnom): no credit card needed, and the Free plan includes $5 of credit every month, enough for about 5,882 ads with this Actor.
 
 ## Run it
 
@@ -104,7 +104,7 @@ One dataset item per result. Main fields: `advertiser_name`, `domain`, `format`,
 
 ## Price
 
-Pay per result: $0.40 per 1,000 ads on the Apify Free plan, less on paid plans. No subscription; Apify bills the run to the user's account.
+Pay per result: $0.85 per 1,000 ads on the Apify Free plan, less on paid plans. No subscription; Apify bills the run to the user's account.
 - Full details: $1.00 per 1,000. One ad enriched with the countries it ran in, Google's impression range per country and the total impression range.
 
 Store page, reviews and full documentation: [Google Ads Transparency Center Scraper](https://apify.com/carabain-digital/google-ads-transparency?fpr=4ijnom)

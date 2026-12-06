@@ -11,7 +11,7 @@ Runs on Apify as the Actor [`carabain-digital/hiringcafe-jobs`](https://apify.co
 
 ## Setup
 
-The user needs an Apify API token in `APIFY_TOKEN` ([console.apify.com/settings/integrations](https://console.apify.com/settings/integrations)). No Apify account yet? [Sign up free](https://console.apify.com/sign-up?fpr=4ijnom): no credit card needed, and the Free plan includes $5 of credit every month, enough for about 5,000 job postings with this Actor.
+The user needs an Apify API token in `APIFY_TOKEN` ([console.apify.com/settings/integrations](https://console.apify.com/settings/integrations)). No Apify account yet? [Sign up free](https://console.apify.com/sign-up?fpr=4ijnom): no credit card needed, and the Free plan includes $5 of credit every month, enough for about 6,172 job postings with this Actor.
 
 ## Run it
 
@@ -123,7 +123,7 @@ One dataset item per result. Main fields: `posted_at`, `title`, `company`, `loca
 
 ## Price
 
-Pay per result: $1.00 per 1,000 job postings on the Apify Free plan, less on paid plans, plus $0.025 per run start per GB of memory. No subscription; Apify bills the run to the user's account.
+Pay per result: $0.81 per 1,000 job postings on the Apify Free plan, less on paid plans, plus $0.025 per run start per GB of memory. No subscription; Apify bills the run to the user's account.
 - Full details: $2.00 per 1,000. Opens each job's page: full description as plain text. Charged only for jobs that were enriched.
 
 Store page, reviews and full documentation: [HiringCafe Jobs Scraper](https://apify.com/carabain-digital/hiringcafe-jobs?fpr=4ijnom)

@@ -11,7 +11,7 @@ Runs on Apify as the Actor [`carabain-digital/tennis-stats`](https://apify.com/c
 
 ## Setup
 
-The user needs an Apify API token in `APIFY_TOKEN` ([console.apify.com/settings/integrations](https://console.apify.com/settings/integrations)). No Apify account yet? [Sign up free](https://console.apify.com/sign-up?fpr=4ijnom): no credit card needed, and the Free plan includes $5 of credit every month, enough for about 12,500 tennis rows with this Actor.
+The user needs an Apify API token in `APIFY_TOKEN` ([console.apify.com/settings/integrations](https://console.apify.com/settings/integrations)). No Apify account yet? [Sign up free](https://console.apify.com/sign-up?fpr=4ijnom): no credit card needed, and the Free plan includes $5 of credit every month, enough for about 5,555 tennis rows with this Actor.
 
 ## Run it
 
@@ -159,7 +159,7 @@ One dataset item per result. Main fields: `type`, `date`, `tournament`, `player_
 
 ## Price
 
-Pay per result: $0.40 per 1,000 tennis rows on the Apify Free plan, less on paid plans. No subscription; Apify bills the run to the user's account.
+Pay per result: $0.90 per 1,000 tennis rows on the Apify Free plan, less on paid plans. No subscription; Apify bills the run to the user's account.
 
 Store page, reviews and full documentation: [Tennis Stats: Rankings, Matches & Odds](https://apify.com/carabain-digital/tennis-stats?fpr=4ijnom)
 

@@ -11,7 +11,7 @@ Runs on Apify as the Actor [`carabain-digital/ycombinator-companies`](https://ap
 
 ## Setup
 
-The user needs an Apify API token in `APIFY_TOKEN` ([console.apify.com/settings/integrations](https://console.apify.com/settings/integrations)). No Apify account yet? [Sign up free](https://console.apify.com/sign-up?fpr=4ijnom): no credit card needed, and the Free plan includes $5 of credit every month, enough for about 10,000 companys with this Actor.
+The user needs an Apify API token in `APIFY_TOKEN` ([console.apify.com/settings/integrations](https://console.apify.com/settings/integrations)). No Apify account yet? [Sign up free](https://console.apify.com/sign-up?fpr=4ijnom): no credit card needed, and the Free plan includes $5 of credit every month, enough for about 5,555 companys with this Actor.
 
 ## Run it
 
@@ -119,7 +119,7 @@ One dataset item per result. Main fields: `name`, `batch_short`, `one_liner`, `w
 
 ## Price
 
-Pay per result: $0.50 per 1,000 companys on the Apify Free plan, less on paid plans. No subscription; Apify bills the run to the user's account.
+Pay per result: $0.90 per 1,000 companys on the Apify Free plan, less on paid plans. No subscription; Apify bills the run to the user's account.
 - Full details: $1.00 per 1,000. Opens each company page: founders with titles, bios, LinkedIn and Twitter, open jobs and their count, year founded, social links and YC partner.
 
 Store page, reviews and full documentation: [Y Combinator Companies Scraper](https://apify.com/carabain-digital/ycombinator-companies?fpr=4ijnom)
