@@ -3,7 +3,7 @@ name: tripadvisor-reviews
 description: "Scrape all reviews of any hotel, restaurant or attraction on Tripadvisor: rating (1-5), text, date, reviewer and reply. Export to JSON, CSV or Excel. Runs the Apify Actor carabain-digital/tripadvisor-reviews. Use for tasks like: Export Tripadvisor reviews to CSV or Excel; Monitor new Tripadvisor reviews of your business."
 ---
 
-# Tripadvisor Reviews Scraper - Hotels & Restaurants
+# Tripadvisor Reviews Scraper - Hotels & Food
 
 Scrape all reviews of any hotel, restaurant or attraction on Tripadvisor: rating (1-5), text, date, reviewer and reply. Export to JSON, CSV or Excel.
 
@@ -85,9 +85,9 @@ One dataset item per result. Main fields: `published_at`, `rating`, `author`, `t
 
 ## Price
 
-Pay per result: $2.00 per 1,000 reviews on the Apify Free plan, less on paid plans, plus $0.025 per run start per GB of memory. No subscription; Apify bills the run to the user's account.
+Pay per result: $2.00 per 1,000 reviews on the Apify Free plan, less on paid plans, plus $0.025 per run start per GB of memory ($0.10 on the Free plan). No subscription; Apify bills the run to the user's account.
 - AI review analysis: $3.00 per 1,000. Sentiment, a score from -1 to 1, topics and a one-line summary for each review with text.
 
-Store page, reviews and full documentation: [Tripadvisor Reviews Scraper - Hotels & Restaurants](https://apify.com/carabain-digital/tripadvisor-reviews?fpr=4ijnom)
+Store page, reviews and full documentation: [Tripadvisor Reviews Scraper - Hotels & Food](https://apify.com/carabain-digital/tripadvisor-reviews?fpr=4ijnom)
 
-Guide with use cases, a tutorial and FAQ: [Tripadvisor Reviews Scraper - Hotels & Restaurants on data.carabaindigital.com](https://data.carabaindigital.com/actors/tripadvisor-reviews/)
+Guide with use cases, a tutorial and FAQ: [Tripadvisor Reviews Scraper - Hotels & Food on data.carabaindigital.com](https://data.carabaindigital.com/actors/tripadvisor-reviews/)

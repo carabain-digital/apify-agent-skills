@@ -3,7 +3,7 @@ name: opentable-reviews
 description: "Scrape all reviews of any restaurant on OpenTable: rating (1-5), text, date, reviewer and reply. Export to JSON, CSV or Excel. Runs the Apify Actor carabain-digital/opentable-reviews. Use for tasks like: Export OpenTable reviews to CSV or Excel; Monitor new OpenTable reviews of your restaurant."
 ---
 
-# OpenTable Reviews Scraper - Ratings, Text & Replies
+# OpenTable Reviews Scraper - Ratings & Replies
 
 Scrape all reviews of any restaurant on OpenTable: rating (1-5), text, date, reviewer and reply. Export to JSON, CSV or Excel.
 
@@ -83,9 +83,9 @@ One dataset item per result. Main fields: `published_at`, `rating`, `author`, `t
 
 ## Price
 
-Pay per result: $2.00 per 1,000 reviews on the Apify Free plan, less on paid plans, plus $0.025 per run start per GB of memory. No subscription; Apify bills the run to the user's account.
+Pay per result: $2.00 per 1,000 reviews on the Apify Free plan, less on paid plans, plus $0.025 per run start per GB of memory ($0.10 on the Free plan). No subscription; Apify bills the run to the user's account.
 - AI review analysis: $3.00 per 1,000. Sentiment, a score from -1 to 1, topics and a one-line summary for each review with text.
 
-Store page, reviews and full documentation: [OpenTable Reviews Scraper - Ratings, Text & Replies](https://apify.com/carabain-digital/opentable-reviews?fpr=4ijnom)
+Store page, reviews and full documentation: [OpenTable Reviews Scraper - Ratings & Replies](https://apify.com/carabain-digital/opentable-reviews?fpr=4ijnom)
 
-Guide with use cases, a tutorial and FAQ: [OpenTable Reviews Scraper - Ratings, Text & Replies on data.carabaindigital.com](https://data.carabaindigital.com/actors/opentable-reviews/)
+Guide with use cases, a tutorial and FAQ: [OpenTable Reviews Scraper - Ratings & Replies on data.carabaindigital.com](https://data.carabaindigital.com/actors/opentable-reviews/)

@@ -130,7 +130,7 @@ One dataset item per result. Main fields: `listed_at`, `title`, `city`, `price`,
 
 ## Price
 
-Pay per result: $1.00 per 1,000 listings on the Apify Free plan, less on paid plans, plus $0.025 per run start per GB of memory. No subscription; Apify bills the run to the user's account.
+Pay per result: $1.00 per 1,000 listings on the Apify Free plan, less on paid plans, plus $0.025 per run start per GB of memory ($0.10 on the Free plan). No subscription; Apify bills the run to the user's account.
 - Full details: $3.00 per 1,000. One listing enriched with its detail page: full description, all photos, coordinates, date listed, bedrooms, bathrooms, plot area, energy label, build year and the agent phone number (sale listings).
 - Price history: $1.00 per 1,000. One listing that already had a history in your named store, annotated with previous price, price change and the price/status history.
 

@@ -123,7 +123,7 @@ One dataset item per result. Main fields: `posted_at`, `title`, `company`, `loca
 
 ## Price
 
-Pay per result: $0.81 per 1,000 job postings on the Apify Free plan, less on paid plans, plus $0.025 per run start per GB of memory. No subscription; Apify bills the run to the user's account.
+Pay per result: $0.81 per 1,000 job postings on the Apify Free plan, less on paid plans, plus $0.025 per run start per GB of memory ($0.10 on the Free plan). No subscription; Apify bills the run to the user's account.
 - Full details: $2.00 per 1,000. Opens each job's page: full description as plain text. Charged only for jobs that were enriched.
 
 Store page, reviews and full documentation: [HiringCafe Jobs Scraper](https://apify.com/carabain-digital/hiringcafe-jobs?fpr=4ijnom)

@@ -99,7 +99,7 @@ One dataset item per result. Main fields: `published_at`, `rating`, `title`, `au
 
 ## Price
 
-Pay per result: $2.00 per 1,000 reviews on the Apify Free plan, less on paid plans, plus $0.025 per run start per GB of memory. No subscription; Apify bills the run to the user's account.
+Pay per result: $2.00 per 1,000 reviews on the Apify Free plan, less on paid plans, plus $0.025 per run start per GB of memory ($0.10 on the Free plan). No subscription; Apify bills the run to the user's account.
 - AI review analysis: $3.00 per 1,000. Sentiment, a score from -1 to 1, topics and a one-line summary for each review with text.
 
 Store page, reviews and full documentation: [Clutch Reviews Scraper](https://apify.com/carabain-digital/clutch-reviews?fpr=4ijnom)

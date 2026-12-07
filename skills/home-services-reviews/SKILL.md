@@ -104,7 +104,7 @@ One dataset item per result. Main fields: `source`, `published_at`, `rating`, `a
 
 ## Price
 
-Pay per result: from $2.28 per 1,000 reviews on the Apify Free plan, less on paid plans, plus $0.025 per run start per GB of memory. No subscription; Apify bills the run to the user's account.
+Pay per result: from $2.28 per 1,000 reviews on the Apify Free plan, less on paid plans, plus $0.025 per run start per GB of memory ($0.10 on the Free plan). No subscription; Apify bills the run to the user's account.
 - Angi review: $2.28 per 1,000.
 - Thumbtack review: $3.12 per 1,000.
 - Nextdoor review: $3.36 per 1,000.

@@ -138,7 +138,7 @@ One dataset item per result. Main fields: `name`, `vendor`, `rating`, `reviewCou
 
 ## Price
 
-Pay per result: $2.50 per 1,000 products on the Apify Free plan, less on paid plans, plus $0.0125 per run start per GB of memory. No subscription; Apify bills the run to the user's account.
+Pay per result: $2.50 per 1,000 products on the Apify Free plan, less on paid plans, plus $0.0125 per run start per GB of memory ($0.05 on the Free plan). No subscription; Apify bills the run to the user's account.
 - Details (pricing plans, pros and cons): $2.00 per 1,000. One product enriched from its Capterra page: pricing plans, deployment and support, AI pros and cons, reviewer profile, categories, integrations, alternatives.
 - User review: $1.00 per 1,000. One Capterra user review of a product: ratings, title, text, pros, cons, date, reviewer and the vendor's reply.
 

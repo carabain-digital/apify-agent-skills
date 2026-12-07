@@ -150,7 +150,7 @@ One dataset item per result. Main fields: `listed_at`, `source`, `title`, `city`
 
 ## Price
 
-Pay per result: $1.00 per 1,000 listings on the Apify Free plan, less on paid plans, plus $0.025 per run start per GB of memory. No subscription; Apify bills the run to the user's account.
+Pay per result: $1.00 per 1,000 listings on the Apify Free plan, less on paid plans, plus $0.025 per run start per GB of memory ($0.10 on the Free plan). No subscription; Apify bills the run to the user's account.
 - Full details: $2.00 per 1,000. Opens each listing's detail page on Huislijn and Pararius: description, coordinates, area, agent and more. Pararius details are best effort.
 - Price history: $1.00 per 1,000. One listing that already had a history in your named store, annotated with previous price, price change and the price/status history. The first run of a listing is free.
 

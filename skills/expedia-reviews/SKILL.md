@@ -3,7 +3,7 @@ name: expedia-reviews
 description: "Scrape all reviews of any hotel on Expedia: rating (1-5), text, date, reviewer and reply. Export to JSON, CSV or Excel. Runs the Apify Actor carabain-digital/expedia-reviews. Use for tasks like: Export Expedia reviews to CSV or Excel; Monitor new Expedia reviews of your hotel."
 ---
 
-# Expedia Reviews Scraper - Hotel Reviews & Replies
+# Expedia Reviews Scraper - Hotels & Replies
 
 Scrape all reviews of any hotel on Expedia: rating (1-5), text, date, reviewer and reply. Export to JSON, CSV or Excel.
 
@@ -83,9 +83,9 @@ One dataset item per result. Main fields: `published_at`, `rating`, `author`, `t
 
 ## Price
 
-Pay per result: $2.40 per 1,000 reviews on the Apify Free plan, less on paid plans, plus $0.0375 per run start per GB of memory. No subscription; Apify bills the run to the user's account.
+Pay per result: $2.40 per 1,000 reviews on the Apify Free plan, less on paid plans, plus $0.0375 per run start per GB of memory ($0.15 on the Free plan). No subscription; Apify bills the run to the user's account.
 - AI review analysis: $3.00 per 1,000. Sentiment, a score from -1 to 1, topics and a one-line summary for each review with text.
 
-Store page, reviews and full documentation: [Expedia Reviews Scraper - Hotel Reviews & Replies](https://apify.com/carabain-digital/expedia-reviews?fpr=4ijnom)
+Store page, reviews and full documentation: [Expedia Reviews Scraper - Hotels & Replies](https://apify.com/carabain-digital/expedia-reviews?fpr=4ijnom)
 
-Guide with use cases, a tutorial and FAQ: [Expedia Reviews Scraper - Hotel Reviews & Replies on data.carabaindigital.com](https://data.carabaindigital.com/actors/expedia-reviews/)
+Guide with use cases, a tutorial and FAQ: [Expedia Reviews Scraper - Hotels & Replies on data.carabaindigital.com](https://data.carabaindigital.com/actors/expedia-reviews/)

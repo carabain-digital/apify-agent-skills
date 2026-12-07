@@ -101,7 +101,7 @@ One dataset item per result. Main fields: `source`, `published_at`, `rating`, `a
 
 ## Price
 
-Pay per result: from $2.40 per 1,000 reviews on the Apify Free plan, less on paid plans, plus $0.075 per run start per GB of memory. No subscription; Apify bills the run to the user's account.
+Pay per result: from $2.40 per 1,000 reviews on the Apify Free plan, less on paid plans, plus $0.075 per run start per GB of memory ($0.30 on the Free plan). No subscription; Apify bills the run to the user's account.
 - Expedia review: $2.88 per 1,000.
 - Hotels.com review: $2.88 per 1,000.
 - Vrbo review: $3.00 per 1,000.

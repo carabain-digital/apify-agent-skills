@@ -165,7 +165,7 @@ One dataset item per result. Main fields: `title`, `year`, `mileage`, `fuel_type
 
 ## Price
 
-Pay per result: $1.00 per 1,000 car listings on the Apify Free plan, less on paid plans, plus $0.025 per run start per GB of memory. No subscription; Apify bills the run to the user's account.
+Pay per result: $1.00 per 1,000 car listings on the Apify Free plan, less on paid plans, plus $0.025 per run start per GB of memory ($0.10 on the Free plan). No subscription; Apify bills the run to the user's account.
 - Full details: $3.00 per 1,000. One car listing enriched with its Carvana page: engine, transmission, drivetrain, doors, MPG, Carvana facility address, features by category, inspection summary, recalls, prior use (rental/lease), accident flag, warranty and dimensions.
 - Price history: $1.00 per 1,000. One car listing that already had history in your named history store, enriched with first_seen_at, previous_price, price_change, price_change_pct, status_changed and price_history. The first run of a listing is free.
 

@@ -167,7 +167,7 @@ One dataset item per result. Main fields: `listed_at`, `title`, `price`, `mileag
 
 ## Price
 
-Pay per result: $1.00 per 1,000 car listings on the Apify Free plan, less on paid plans, plus $0.025 per run start per GB of memory. No subscription; Apify bills the run to the user's account.
+Pay per result: $1.00 per 1,000 car listings on the Apify Free plan, less on paid plans, plus $0.025 per run start per GB of memory ($0.10 on the Free plan). No subscription; Apify bills the run to the user's account.
 - Full details: $1.00 per 1,000. One listing enriched with its car page: accident and owner count, store coordinates, prior use (rental, personal), full feature list, warranty and model generation.
 - Price history: $1.00 per 1,000. One listing that already had history in your named history store, enriched with first_seen_at, previous_price, price_change, price_change_pct and price_history. The first run of a listing is free.
 

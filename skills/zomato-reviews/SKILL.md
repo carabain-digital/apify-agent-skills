@@ -3,7 +3,7 @@ name: zomato-reviews
 description: "Scrape the newest reviews of any restaurant on Zomato: rating (1-5), text, date, reviewer and the restaurant's reply. Export to JSON, CSV or Excel. Runs the Apify Actor carabain-digital/zomato-reviews. Use for tasks like: Export Zomato reviews to CSV or Excel; Monitor new Zomato reviews of your restaurant."
 ---
 
-# Zomato Reviews Scraper - Ratings, Text & Replies
+# Zomato Reviews Scraper - Ratings & Replies
 
 Scrape the newest reviews of any restaurant on Zomato: rating (1-5), text, date, reviewer and the restaurant's reply. Export to JSON, CSV or Excel.
 
@@ -87,6 +87,6 @@ One dataset item per result. Main fields: `published_at`, `rating`, `author`, `t
 Pay per result: $2.00 per 1,000 reviews on the Apify Free plan, less on paid plans. No subscription; Apify bills the run to the user's account.
 - AI review analysis: $3.00 per 1,000. Sentiment, a score from -1 to 1, topics and a one-line summary for each review with text.
 
-Store page, reviews and full documentation: [Zomato Reviews Scraper - Ratings, Text & Replies](https://apify.com/carabain-digital/zomato-reviews?fpr=4ijnom)
+Store page, reviews and full documentation: [Zomato Reviews Scraper - Ratings & Replies](https://apify.com/carabain-digital/zomato-reviews?fpr=4ijnom)
 
-Guide with use cases, a tutorial and FAQ: [Zomato Reviews Scraper - Ratings, Text & Replies on data.carabaindigital.com](https://data.carabaindigital.com/actors/zomato-reviews/)
+Guide with use cases, a tutorial and FAQ: [Zomato Reviews Scraper - Ratings & Replies on data.carabaindigital.com](https://data.carabaindigital.com/actors/zomato-reviews/)

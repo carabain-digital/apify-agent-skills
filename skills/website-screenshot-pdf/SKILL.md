@@ -119,7 +119,7 @@ One dataset item per result. Main fields: `fileUrl`, `url`, `title`, `statusCode
 
 ## Price
 
-Pay per result: $5.00 per 1,000 captured pages on the Apify Free plan, less on paid plans, plus $0.01 per run start per GB of memory. No subscription; Apify bills the run to the user's account.
+Pay per result: $5.00 per 1,000 captured pages on the Apify Free plan, less on paid plans, plus $0.01 per run start per GB of memory ($0.04 on the Free plan). No subscription; Apify bills the run to the user's account.
 - Unblocked page (residential IP): $5.00 per 1,000. One page that was loaded through a residential IP: a page that blocked the direct load (Cloudflare, DataDome, HTTP 403/429), or every page with Capture from country. Charged only when the capture succeeded.
 
 Store page, reviews and full documentation: [Website Screenshot & PDF - Full Page, Any Site](https://apify.com/carabain-digital/website-screenshot-pdf?fpr=4ijnom)

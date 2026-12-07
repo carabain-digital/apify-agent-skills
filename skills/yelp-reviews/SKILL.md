@@ -3,7 +3,7 @@ name: yelp-reviews
 description: "Scrape all reviews of any business on Yelp: rating (1-5), text, date, reviewer and reply. Export to JSON, CSV or Excel. Runs the Apify Actor carabain-digital/yelp-reviews. Use for tasks like: Export Yelp reviews to CSV or Excel; Monitor new Yelp reviews of your business."
 ---
 
-# Yelp Reviews Scraper - Ratings, Text & Owner Replies
+# Yelp Reviews Scraper - Ratings & Replies
 
 Scrape all reviews of any business on Yelp: rating (1-5), text, date, reviewer and reply. Export to JSON, CSV or Excel.
 
@@ -88,6 +88,6 @@ One dataset item per result. Main fields: `published_at`, `rating`, `author`, `t
 Pay per result: $0.28 per 1,000 reviews on the Apify Free plan, less on paid plans. No subscription; Apify bills the run to the user's account.
 - AI review analysis: $3.00 per 1,000. Sentiment, a score from -1 to 1, topics and a one-line summary for each review with text.
 
-Store page, reviews and full documentation: [Yelp Reviews Scraper - Ratings, Text & Owner Replies](https://apify.com/carabain-digital/yelp-reviews?fpr=4ijnom)
+Store page, reviews and full documentation: [Yelp Reviews Scraper - Ratings & Replies](https://apify.com/carabain-digital/yelp-reviews?fpr=4ijnom)
 
-Guide with use cases, a tutorial and FAQ: [Yelp Reviews Scraper - Ratings, Text & Owner Replies on data.carabaindigital.com](https://data.carabaindigital.com/actors/yelp-reviews/)
+Guide with use cases, a tutorial and FAQ: [Yelp Reviews Scraper - Ratings & Replies on data.carabaindigital.com](https://data.carabaindigital.com/actors/yelp-reviews/)

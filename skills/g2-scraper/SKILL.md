@@ -3,7 +3,7 @@ name: g2-scraper
 description: "Scrape G2 (g2.com) software products per category: name, vendor, rating, review count, pros and cons, prices. Add-ons: website, description, pricing plans, languages, and user reviews. Runs the Apify Actor carabain-digital/g2-scraper. Use for tasks like: G2 CRM software vendors with websites and pricing; Monitor G2 reviews of competing products."
 ---
 
-# G2 Scraper - Software Products, Ratings, Reviews
+# G2 Scraper - Software, Ratings, Reviews
 
 Scrape G2 (g2.com) software products per category: name, vendor, rating, review count, pros and cons, prices. Add-ons: website, description, pricing plans, languages, and user reviews.
 
@@ -119,10 +119,10 @@ One dataset item per result. Main fields: `name`, `vendor`, `rating`, `reviewCou
 
 ## Price
 
-Pay per result: $2.50 per 1,000 products on the Apify Free plan, less on paid plans, plus $0.0125 per run start per GB of memory. No subscription; Apify bills the run to the user's account.
+Pay per result: $2.50 per 1,000 products on the Apify Free plan, less on paid plans, plus $0.0125 per run start per GB of memory ($0.05 on the Free plan). No subscription; Apify bills the run to the user's account.
 - Details (website, pricing plans): $2.00 per 1,000. One product enriched from its G2 page: website, description, all categories, pricing plans with prices, languages, solution type.
 - User review: $2.00 per 1,000. One G2 user review of a product: rating, title, full text, date, author and the vendor's reply.
 
-Store page, reviews and full documentation: [G2 Scraper - Software Products, Ratings, Reviews](https://apify.com/carabain-digital/g2-scraper?fpr=4ijnom)
+Store page, reviews and full documentation: [G2 Scraper - Software, Ratings, Reviews](https://apify.com/carabain-digital/g2-scraper?fpr=4ijnom)
 
-Guide with use cases, a tutorial and FAQ: [G2 Scraper - Software Products, Ratings, Reviews on data.carabaindigital.com](https://data.carabaindigital.com/actors/g2-scraper/)
+Guide with use cases, a tutorial and FAQ: [G2 Scraper - Software, Ratings, Reviews on data.carabaindigital.com](https://data.carabaindigital.com/actors/g2-scraper/)

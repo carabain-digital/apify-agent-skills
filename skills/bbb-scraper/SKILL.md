@@ -3,7 +3,7 @@ name: bbb-scraper
 description: "Scrape BBB (Better Business Bureau, bbb.org) business listings by keyword and location: name, BBB rating, accreditation, phone, address, categories. Add-ons: owners and contacts, email, website, business details, customer reviews and complaints. Runs the Apify Actor carabain-digital/bbb-scraper. Use for tasks like: BBB roofing contractor leads in Denver with owners; Monitor BBB complaints and reviews of a company."
 ---
 
-# BBB Scraper - Leads, Ratings, Reviews, Complaints
+# BBB Scraper - Leads, Ratings, Complaints
 
 Scrape BBB (Better Business Bureau, bbb.org) business listings by keyword and location: name, BBB rating, accreditation, phone, address, categories. Add-ons: owners and contacts, email, website, business details, customer reviews and complaints.
 
@@ -144,11 +144,11 @@ One dataset item per result. Main fields: `name`, `bbbRating`, `accredited`, `ca
 
 ## Price
 
-Pay per result: $2.50 per 1,000 businesss on the Apify Free plan, less on paid plans, plus $0.025 per run start per GB of memory. No subscription; Apify bills the run to the user's account.
+Pay per result: $2.50 per 1,000 businesss on the Apify Free plan, less on paid plans, plus $0.025 per run start per GB of memory ($0.10 on the Free plan). No subscription; Apify bills the run to the user's account.
 - Details (owners, email, website): $2.00 per 1,000. One business enriched from its BBB profile: website, email, owners and managers, extra phones, entity type, years in business, key dates, review and complaint counts, description.
 - Customer review: $1.50 per 1,000. One BBB customer review of a business: rating, text, date, author and the business's reply.
 - Complaint: $1.50 per 1,000. One BBB complaint against a business: type, status, date, text and the replies of business and customer.
 
-Store page, reviews and full documentation: [BBB Scraper - Leads, Ratings, Reviews, Complaints](https://apify.com/carabain-digital/bbb-scraper?fpr=4ijnom)
+Store page, reviews and full documentation: [BBB Scraper - Leads, Ratings, Complaints](https://apify.com/carabain-digital/bbb-scraper?fpr=4ijnom)
 
-Guide with use cases, a tutorial and FAQ: [BBB Scraper - Leads, Ratings, Reviews, Complaints on data.carabaindigital.com](https://data.carabaindigital.com/actors/bbb-scraper/)
+Guide with use cases, a tutorial and FAQ: [BBB Scraper - Leads, Ratings, Complaints on data.carabaindigital.com](https://data.carabaindigital.com/actors/bbb-scraper/)

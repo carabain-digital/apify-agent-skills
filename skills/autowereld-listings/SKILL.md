@@ -165,7 +165,7 @@ One dataset item per result. Main fields: `listed_at`, `title`, `price`, `year`,
 
 ## Price
 
-Pay per result: $1.00 per 1,000 car listings on the Apify Free plan, less on paid plans, plus $0.05 per run start per GB of memory. No subscription; Apify bills the run to the user's account.
+Pay per result: $1.00 per 1,000 car listings on the Apify Free plan, less on paid plans, plus $0.05 per run start per GB of memory ($0.20 on the Free plan). No subscription; Apify bills the run to the user's account.
 - Full details: $1.00 per 1,000. One car enriched with its AutoWereld page: licence plate (kenteken), date listed, dealer description, full equipment list by category, all photos, dealer address, phone and coordinates, seats, power, APK expiry, consumption, CO2, torque, drive, damage history.
 - Price history: $1.00 per 1,000. One car that already had history in your named history store, enriched with first_seen_at, previous_price, price_change, price_change_pct, status_changed and price_history. The first run of a car is free.
 

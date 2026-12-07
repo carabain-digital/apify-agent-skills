@@ -116,7 +116,7 @@ One dataset item per result. Main fields: `event_name`, `event_date`, `city`, `t
 
 ## Price
 
-Pay per result: $2.00 per 1,000 listings on the Apify Free plan, less on paid plans, plus $0.025 per run start per GB of memory. No subscription; Apify bills the run to the user's account.
+Pay per result: $2.00 per 1,000 listings on the Apify Free plan, less on paid plans, plus $0.025 per run start per GB of memory ($0.10 on the Free plan). No subscription; Apify bills the run to the user's account.
 
 Store page, reviews and full documentation: [TicketSwap Listings Scraper](https://apify.com/carabain-digital/ticketswap-listings?fpr=4ijnom)
 
