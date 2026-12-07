@@ -121,3 +121,5 @@ One dataset item per result. Main fields: `title`, `artist`, `type`, `isrc`, `sp
 Pay per result: $0.50 per 1,000 music link sets on the Apify Free plan, less on paid plans. No subscription; Apify bills the run to the user's account.
 
 Store page, reviews and full documentation: [Songlink Music Links, Spotify to Apple Music](https://apify.com/carabain-digital/songlink-links?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [Songlink Music Links, Spotify to Apple Music on data.carabaindigital.com](https://data.carabaindigital.com/actors/songlink-links/)

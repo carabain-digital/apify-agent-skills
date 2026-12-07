@@ -130,3 +130,5 @@ Pay per result: $0.50 per 1,000 job postings on the Apify Free plan, less on pai
 - Full details: $1.00 per 1,000. Opens each job's page: full description (plain text), employment type and expiry date.
 
 Store page, reviews and full documentation: [Getro Jobs Scraper](https://apify.com/carabain-digital/getro-jobs?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [Getro Jobs Scraper on data.carabaindigital.com](https://data.carabaindigital.com/actors/getro-jobs/)

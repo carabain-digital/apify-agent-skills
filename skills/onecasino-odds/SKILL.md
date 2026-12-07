@@ -108,3 +108,5 @@ One dataset item per result. Main fields: `event_name`, `league`, `start_time`, 
 Pay per result: $1.00 per 1,000 markets on the Apify Free plan, less on paid plans. No subscription; Apify bills the run to the user's account.
 
 Store page, reviews and full documentation: [One Casino Odds Scraper](https://apify.com/carabain-digital/onecasino-odds?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [One Casino Odds Scraper on data.carabaindigital.com](https://data.carabaindigital.com/actors/onecasino-odds/)

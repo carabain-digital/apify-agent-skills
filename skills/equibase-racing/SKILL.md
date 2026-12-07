@@ -127,3 +127,5 @@ One dataset item per result. Main fields: `race_date`, `track_code`, `race_numbe
 Pay per result: $1.00 per 1,000 runners on the Apify Free plan, less on paid plans, plus $0.025 per run start per GB of memory ($0.10 on the Free plan). No subscription; Apify bills the run to the user's account.
 
 Store page, reviews and full documentation: [Equibase Horse Racing Scraper](https://apify.com/carabain-digital/equibase-racing?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [Equibase Horse Racing Scraper on data.carabaindigital.com](https://data.carabaindigital.com/actors/equibase-racing/)

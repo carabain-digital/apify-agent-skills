@@ -108,3 +108,5 @@ One dataset item per result. Main fields: `event_name`, `league`, `start_time`, 
 Pay per result: $1.00 per 1,000 markets on the Apify Free plan, less on paid plans. No subscription; Apify bills the run to the user's account.
 
 Store page, reviews and full documentation: [TonyBet Odds Scraper](https://apify.com/carabain-digital/tonybet-odds?fpr=4ijnom)
+
+Guide with use cases, a tutorial and FAQ: [TonyBet Odds Scraper on data.carabaindigital.com](https://data.carabaindigital.com/actors/tonybet-odds/)
