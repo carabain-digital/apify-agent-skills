@@ -55,6 +55,7 @@ MCP: add the Apify MCP server with this Actor as a tool: `https://mcp.apify.com/
 | `seller_type` | string | Dealer or private seller. Example: `private`. Values: `any`, `dealer`, `private`. Default: `"any"`. |
 | `location` | string | Search around a postcode or city in the chosen country. Example: `10115`, `München`, `Utrecht`, `Gent`. |
 | `radius_km` | integer | Distance around the location, in km. Example: `50`. Only used with a location. Default: `50`. |
+| `listingUrls` | array | Check 1–100 direct autoscout24.nl/aanbod/ links instead of searching. Enable Full details to enrich active listings. Omit this field for searches. Format: `[{"url": "https://..."}]`. |
 | `start_urls` | array | Search result pages copied from any AutoScout24 site; they replace the filters above. Example: `https://www.autoscout24.de/lst/bmw/x1?fregfrom=2018&priceto=30000`. All filters and the sort order in the URL are kept (newest first when the URL has none); the page number is ignored. Format: `[{"url": "https://..."}]`. |
 | `limit` | integer | Stop after this many listings (newest first). Example: `500`. One search on AutoScout24 pages through at most 4,000 cars; above that the Actor splits the search into price bands automatically. Default: `100`. |
 | `includeDetails` | boolean | Also open each listing: description, all equipment, body type, colour, doors, seats, engine size, gears, previous owners, accident and service history, warranty, coordinates, listing date, views, VAT/net price and AutoScout24's market price (median and rating bands). Adds $0.95 per 1,000 listings. About 1 s extra per 10 listings. Default: `false`. |
@@ -138,6 +139,7 @@ One dataset item per result. Main fields: `title`, `year`, `mileage`, `fuel_type
 | `seller_rating_count` | integer | Number of dealer reviews |
 | `seller_contact_name` | string | Dealer contact person |
 | `online_purchase` | boolean | True when the car can be bought online through AutoScout24 (smyle) |
+| `availability` | string | Direct URL checks only. active, offline (HTTP 404 or 410), or unknown. |
 | `details_fetched` | boolean | True when the Full details add-on enriched this item |
 | `seller_phones` | array | Details add-on: all seller phone numbers |
 | `seller_whatsapp` | string | Details add-on: seller WhatsApp number |
