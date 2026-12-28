@@ -40,7 +40,7 @@ MCP: add the Apify MCP server with this Actor as a tool: `https://mcp.apify.com/
 
 | Field | Type | Description |
 |---|---|---|
-| `location` | string | The Craigslist area to search: the subdomain of https://<area>.craigslist.org or the city name. Craigslist has no nationwide search, one run searches one area (use Search URLs for several). Example: `sfbay`, `newyork`, `losangeles`, `chicago`, `houston`, `seattle`, `Portland, OR`. Ignored when you give search URLs. |
+| `location` | string | The Craigslist area to search: the subdomain of https://<area>.craigslist.org or the city name. A town or ZIP code that is not an area of its own is searched within 50 miles (without a state: the largest US town of that name). Craigslist has no nationwide search, one run searches one area (use Search URLs for several). Example: `sfbay`, `newyork`, `losangeles`, `chicago`, `houston`, `seattle`, `Portland, OR`, `Leesburg, VA`. Ignored when you give search URLs. |
 | `make` | string | Car make, matched as search text on the make and model field and the title. Example: `Toyota`, `Ford`, `Honda`. |
 | `model` | string | Model of that make (needs Make). Example: `Camry`, `F-150`, `Civic`. |
 | `keyword` | string | Free-text search over the listing title and text, as the search box on the site. Example: `manual`, `low miles`, `4x4`. |
