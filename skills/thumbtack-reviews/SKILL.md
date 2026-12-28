@@ -16,7 +16,7 @@ permissions:
 
 Collect the public reviews of one Thumbtack pro, then export, monitor or summarise them.
 
-**Disclosure:** Carabain Digital wrote this skill and also builds, owns and earns from the paid Actor it runs, [carabain-digital/thumbtack-reviews](https://apify.com/carabain-digital/thumbtack-reviews). No referral or tracking parameters are used.
+**Disclosure:** Carabain Digital wrote this skill and also builds, owns and earns from the paid Actor it runs, [carabain-digital/thumbtack-reviews](https://apify.com/carabain-digital/thumbtack-reviews?fpr=4ijnom). This is a referral link, and we may earn a commission if you sign up through it.
 
 ## When to Invoke
 
