@@ -9,6 +9,8 @@ Scrape Craigslist in every category: for sale, apartments and rooms, jobs, servi
 
 Runs on Apify as the Actor [`carabain-digital/craigslist-listings`](https://apify.com/carabain-digital/craigslist-listings?fpr=4ijnom), billed per result to the user's own Apify account.
 
+Some links to Apify are referral links: we may earn a commission if you sign up through them.
+
 ## Setup
 
 The user needs an Apify API token in `APIFY_TOKEN` ([console.apify.com/settings/integrations](https://console.apify.com/settings/integrations)). No Apify account yet? [Sign up free](https://console.apify.com/sign-up?fpr=4ijnom): no credit card needed, and the Free plan includes $5 of credit every month, enough for about 3,086 listings with this Actor.
@@ -23,7 +25,7 @@ curl -X POST 'https://api.apify.com/v2/acts/carabain-digital~craigslist-listings
   -d '{"location": "austin", "category": "apa", "min_bedrooms": 2, "max_price": 2500, "limit": 100}'
 ```
 
-Python (`pip install apify-client`):
+Python 3.11 or newer (`pip install "apify-client>=3"`):
 
 ```python
 import os
@@ -31,10 +33,10 @@ from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
 run = client.actor("carabain-digital/craigslist-listings").call(run_input={'location': 'austin', 'category': 'apa', 'min_bedrooms': 2, 'max_price': 2500, 'limit': 100})
-items = client.dataset(run["defaultDatasetId"]).list_items().items
+items = client.dataset(run.default_dataset_id).list_items().items
 ```
 
-MCP: add the Apify MCP server with this Actor as a tool: `https://mcp.apify.com/?actors=carabain-digital/craigslist-listings`.
+MCP: add the Apify MCP server with this Actor as a tool: `https://mcp.apify.com/?tools=carabain-digital/craigslist-listings`.
 
 ## Input
 

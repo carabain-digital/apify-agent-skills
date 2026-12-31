@@ -1,13 +1,15 @@
 ---
 name: zillow-reviews
-description: "Scrape all reviews of any real estate agent on Zillow: rating (1-5), text, date, reviewer and reply. Export to JSON, CSV or Excel. Runs the Apify Actor carabain-digital/zillow-reviews. Use for tasks like: Export Zillow reviews to CSV or Excel; Monitor new Zillow reviews of your agent profile."
+description: "Scrape all public reviews of any real estate agent or team on Zillow: star rating, review text, date, reviewer and the agent's reply. Export to JSON, CSV or Excel. No proxy and no Zillow account needed. From $1.20 per 1,000 reviews ($2.00 on a free account), optional AI sentiment analysis. Runs the Apify Actor carabain-digital/zillow-reviews. Use for tasks like: Export Zillow reviews to CSV or Excel; Monitor new Zillow reviews of your agent profile."
 ---
 
 # Zillow Agent Reviews Scraper
 
-Scrape all reviews of any real estate agent on Zillow: rating (1-5), text, date, reviewer and reply. Export to JSON, CSV or Excel.
+Scrape all public reviews of any real estate agent or team on Zillow: star rating, review text, date, reviewer and the agent's reply. Export to JSON, CSV or Excel. No proxy and no Zillow account needed. From $1.20 per 1,000 reviews ($2.00 on a free account), optional AI sentiment analysis.
 
 Runs on Apify as the Actor [`carabain-digital/zillow-reviews`](https://apify.com/carabain-digital/zillow-reviews?fpr=4ijnom), billed per result to the user's own Apify account.
+
+Some links to Apify are referral links: we may earn a commission if you sign up through them.
 
 ## Setup
 
@@ -23,7 +25,7 @@ curl -X POST 'https://api.apify.com/v2/acts/carabain-digital~zillow-reviews/run-
   -d '{"url": "https://www.zillow.com/profile/BariLevineBruszer", "limit": 100}'
 ```
 
-Python (`pip install apify-client`):
+Python 3.11 or newer (`pip install "apify-client>=3"`):
 
 ```python
 import os
@@ -31,10 +33,10 @@ from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
 run = client.actor("carabain-digital/zillow-reviews").call(run_input={'url': 'https://www.zillow.com/profile/BariLevineBruszer', 'limit': 100})
-items = client.dataset(run["defaultDatasetId"]).list_items().items
+items = client.dataset(run.default_dataset_id).list_items().items
 ```
 
-MCP: add the Apify MCP server with this Actor as a tool: `https://mcp.apify.com/?actors=carabain-digital/zillow-reviews`.
+MCP: add the Apify MCP server with this Actor as a tool: `https://mcp.apify.com/?tools=carabain-digital/zillow-reviews`.
 
 ## Input
 

@@ -9,6 +9,8 @@ Scrape doctor reviews from Zocdoc, Healthgrades, Vitals and WebMD in one run. Pa
 
 Runs on Apify as the Actor [`carabain-digital/healthcare-reviews`](https://apify.com/carabain-digital/healthcare-reviews?fpr=4ijnom), billed per result to the user's own Apify account.
 
+Some links to Apify are referral links: we may earn a commission if you sign up through them.
+
 ## Setup
 
 The user needs an Apify API token in `APIFY_TOKEN` ([console.apify.com/settings/integrations](https://console.apify.com/settings/integrations)). No Apify account yet? [Sign up free](https://console.apify.com/sign-up?fpr=4ijnom): no credit card needed, and the Free plan includes $5 of credit every month, enough for about 2,976 reviews with this Actor.
@@ -23,7 +25,7 @@ curl -X POST 'https://api.apify.com/v2/acts/carabain-digital~healthcare-reviews/
   -d '{"startUrls": [{"url": "https://www.zocdoc.com/practice/westside-family-medicine-1174"}, {"url": "https://www.healthgrades.com/physician/dr-jonathon-wertz-x5ksw"}, {"url": "https://www.vitals.com/doctors/beth-shubin-stein-epgjil"}, {"url": "https://doctor.webmd.com/doctor/anne-allen-39dc0b60-ef7b-47d0-9893-e7ac395a44db-overview"}], "limit": 50}'
 ```
 
-Python (`pip install apify-client`):
+Python 3.11 or newer (`pip install "apify-client>=3"`):
 
 ```python
 import os
@@ -31,10 +33,10 @@ from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
 run = client.actor("carabain-digital/healthcare-reviews").call(run_input={'startUrls': [{'url': 'https://www.zocdoc.com/practice/westside-family-medicine-1174'}, {'url': 'https://www.healthgrades.com/physician/dr-jonathon-wertz-x5ksw'}, {'url': 'https://www.vitals.com/doctors/beth-shubin-stein-epgjil'}, {'url': 'https://doctor.webmd.com/doctor/anne-allen-39dc0b60-ef7b-47d0-9893-e7ac395a44db-overview'}], 'limit': 50})
-items = client.dataset(run["defaultDatasetId"]).list_items().items
+items = client.dataset(run.default_dataset_id).list_items().items
 ```
 
-MCP: add the Apify MCP server with this Actor as a tool: `https://mcp.apify.com/?actors=carabain-digital/healthcare-reviews`.
+MCP: add the Apify MCP server with this Actor as a tool: `https://mcp.apify.com/?tools=carabain-digital/healthcare-reviews`.
 
 ## Input
 

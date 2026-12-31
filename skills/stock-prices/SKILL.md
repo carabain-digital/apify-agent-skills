@@ -9,6 +9,8 @@ Daily, weekly and monthly OHLCV price history of shares, ETFs and indices worldw
 
 Runs on Apify as the Actor [`carabain-digital/stock-prices`](https://apify.com/carabain-digital/stock-prices?fpr=4ijnom), billed per result to the user's own Apify account.
 
+Some links to Apify are referral links: we may earn a commission if you sign up through them.
+
 ## Setup
 
 The user needs an Apify API token in `APIFY_TOKEN` ([console.apify.com/settings/integrations](https://console.apify.com/settings/integrations)). No Apify account yet? [Sign up free](https://console.apify.com/sign-up?fpr=4ijnom): no credit card needed, and the Free plan includes $5 of credit every month, enough for about 16,666 price bars with this Actor.
@@ -23,7 +25,7 @@ curl -X POST 'https://api.apify.com/v2/acts/carabain-digital~stock-prices/run-sy
   -d '{"symbols": ["AAPL", "MSFT", "NVDA", "GOOGL", "AMZN", "META", "TSLA"], "interval": "1d", "technicalIndicators": true}'
 ```
 
-Python (`pip install apify-client`):
+Python 3.11 or newer (`pip install "apify-client>=3"`):
 
 ```python
 import os
@@ -31,10 +33,10 @@ from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
 run = client.actor("carabain-digital/stock-prices").call(run_input={'symbols': ['AAPL', 'MSFT', 'NVDA', 'GOOGL', 'AMZN', 'META', 'TSLA'], 'interval': '1d', 'technicalIndicators': True})
-items = client.dataset(run["defaultDatasetId"]).list_items().items
+items = client.dataset(run.default_dataset_id).list_items().items
 ```
 
-MCP: add the Apify MCP server with this Actor as a tool: `https://mcp.apify.com/?actors=carabain-digital/stock-prices`.
+MCP: add the Apify MCP server with this Actor as a tool: `https://mcp.apify.com/?tools=carabain-digital/stock-prices`.
 
 ## Input
 

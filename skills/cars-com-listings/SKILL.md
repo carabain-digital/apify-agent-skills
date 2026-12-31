@@ -9,6 +9,8 @@ Scrape new and used car listings from Cars.com, a top US car marketplace: price,
 
 Runs on Apify as the Actor [`carabain-digital/cars-com-listings`](https://apify.com/carabain-digital/cars-com-listings?fpr=4ijnom), billed per result to the user's own Apify account.
 
+Some links to Apify are referral links: we may earn a commission if you sign up through them.
+
 ## Setup
 
 The user needs an Apify API token in `APIFY_TOKEN` ([console.apify.com/settings/integrations](https://console.apify.com/settings/integrations)). No Apify account yet? [Sign up free](https://console.apify.com/sign-up?fpr=4ijnom): no credit card needed, and the Free plan includes $5 of credit every month, enough for about 5,000 car listings with this Actor.
@@ -23,7 +25,7 @@ curl -X POST 'https://api.apify.com/v2/acts/carabain-digital~cars-com-listings/r
   -d '{"make": "Toyota", "model": "RAV4", "condition": "used", "max_price": 30000, "location": "60601", "radius_miles": 50, "limit": 200}'
 ```
 
-Python (`pip install apify-client`):
+Python 3.11 or newer (`pip install "apify-client>=3"`):
 
 ```python
 import os
@@ -31,10 +33,10 @@ from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
 run = client.actor("carabain-digital/cars-com-listings").call(run_input={'make': 'Toyota', 'model': 'RAV4', 'condition': 'used', 'max_price': 30000, 'location': '60601', 'radius_miles': 50, 'limit': 200})
-items = client.dataset(run["defaultDatasetId"]).list_items().items
+items = client.dataset(run.default_dataset_id).list_items().items
 ```
 
-MCP: add the Apify MCP server with this Actor as a tool: `https://mcp.apify.com/?actors=carabain-digital/cars-com-listings`.
+MCP: add the Apify MCP server with this Actor as a tool: `https://mcp.apify.com/?tools=carabain-digital/cars-com-listings`.
 
 ## Input
 

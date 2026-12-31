@@ -9,6 +9,8 @@ Scrape car listings from Autotrader.com (USA): new, used and certified cars from
 
 Runs on Apify as the Actor [`carabain-digital/autotrader-listings`](https://apify.com/carabain-digital/autotrader-listings?fpr=4ijnom), billed per result to the user's own Apify account.
 
+Some links to Apify are referral links: we may earn a commission if you sign up through them.
+
 ## Setup
 
 The user needs an Apify API token in `APIFY_TOKEN` ([console.apify.com/settings/integrations](https://console.apify.com/settings/integrations)). No Apify account yet? [Sign up free](https://console.apify.com/sign-up?fpr=4ijnom): no credit card needed, and the Free plan includes $5 of credit every month, enough for about 5,000 car listings with this Actor.
@@ -23,7 +25,7 @@ curl -X POST 'https://api.apify.com/v2/acts/carabain-digital~autotrader-listings
   -d '{"make": "Toyota", "model": "Camry", "condition": "used", "min_year": 2018, "max_year": 2023, "min_price": 10000, "max_price": 30000, "max_mileage": 80000, "location": "10001", "radius_km": 160, "limit": 200}'
 ```
 
-Python (`pip install apify-client`):
+Python 3.11 or newer (`pip install "apify-client>=3"`):
 
 ```python
 import os
@@ -31,10 +33,10 @@ from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
 run = client.actor("carabain-digital/autotrader-listings").call(run_input={'make': 'Toyota', 'model': 'Camry', 'condition': 'used', 'min_year': 2018, 'max_year': 2023, 'min_price': 10000, 'max_price': 30000, 'max_mileage': 80000, 'location': '10001', 'radius_km': 160, 'limit': 200})
-items = client.dataset(run["defaultDatasetId"]).list_items().items
+items = client.dataset(run.default_dataset_id).list_items().items
 ```
 
-MCP: add the Apify MCP server with this Actor as a tool: `https://mcp.apify.com/?actors=carabain-digital/autotrader-listings`.
+MCP: add the Apify MCP server with this Actor as a tool: `https://mcp.apify.com/?tools=carabain-digital/autotrader-listings`.
 
 ## Input
 

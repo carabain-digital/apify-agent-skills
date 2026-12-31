@@ -9,6 +9,8 @@ Live and pre-match betting odds from DraftKings Sportsbook (US): moneyline, spre
 
 Runs on Apify as the Actor [`carabain-digital/draftkings-odds`](https://apify.com/carabain-digital/draftkings-odds?fpr=4ijnom), billed per result to the user's own Apify account.
 
+Some links to Apify are referral links: we may earn a commission if you sign up through them.
+
 ## Setup
 
 The user needs an Apify API token in `APIFY_TOKEN` ([console.apify.com/settings/integrations](https://console.apify.com/settings/integrations)). No Apify account yet? [Sign up free](https://console.apify.com/sign-up?fpr=4ijnom): no credit card needed, and the Free plan includes $5 of credit every month, enough for about 1,858 market lines with this Actor.
@@ -23,7 +25,7 @@ curl -X POST 'https://api.apify.com/v2/acts/carabain-digital~draftkings-odds/run
   -d '{"sports": ["american_football"], "leagues": ["NFL"], "markets": "main", "include_live": true}'
 ```
 
-Python (`pip install apify-client`):
+Python 3.11 or newer (`pip install "apify-client>=3"`):
 
 ```python
 import os
@@ -31,10 +33,10 @@ from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
 run = client.actor("carabain-digital/draftkings-odds").call(run_input={'sports': ['american_football'], 'leagues': ['NFL'], 'markets': 'main', 'include_live': True})
-items = client.dataset(run["defaultDatasetId"]).list_items().items
+items = client.dataset(run.default_dataset_id).list_items().items
 ```
 
-MCP: add the Apify MCP server with this Actor as a tool: `https://mcp.apify.com/?actors=carabain-digital/draftkings-odds`.
+MCP: add the Apify MCP server with this Actor as a tool: `https://mcp.apify.com/?tools=carabain-digital/draftkings-odds`.
 
 ## Input
 

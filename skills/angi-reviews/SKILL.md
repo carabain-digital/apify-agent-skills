@@ -1,13 +1,15 @@
 ---
 name: angi-reviews
-description: "Scrape all reviews of any home-service pro on Angi: rating (1-5), text, date, reviewer and reply. Export to JSON, CSV or Excel. Runs the Apify Actor carabain-digital/angi-reviews. Use for tasks like: Export Angi reviews to CSV or Excel; Monitor new Angi reviews of your business."
+description: "Scrape every review of a home-service pro on Angi (Angie's List): star rating, review text, month, reviewer name and the pro's reply. Set a limit or a cutoff date, turn on AI sentiment analysis, and export to JSON, CSV or Excel. A US residential proxy is included, and you need no Angi account. Runs the Apify Actor carabain-digital/angi-reviews. Use for tasks like: Export Angi reviews to CSV or Excel; Monitor new Angi reviews of your business."
 ---
 
 # Angi Reviews Scraper
 
-Scrape all reviews of any home-service pro on Angi: rating (1-5), text, date, reviewer and reply. Export to JSON, CSV or Excel.
+Scrape every review of a home-service pro on Angi (Angie's List): star rating, review text, month, reviewer name and the pro's reply. Set a limit or a cutoff date, turn on AI sentiment analysis, and export to JSON, CSV or Excel. A US residential proxy is included, and you need no Angi account.
 
 Runs on Apify as the Actor [`carabain-digital/angi-reviews`](https://apify.com/carabain-digital/angi-reviews?fpr=4ijnom), billed per result to the user's own Apify account.
+
+Some links to Apify are referral links: we may earn a commission if you sign up through them.
 
 ## Setup
 
@@ -23,7 +25,7 @@ curl -X POST 'https://api.apify.com/v2/acts/carabain-digital~angi-reviews/run-sy
   -d '{"url": "https://www.angi.com/companylist/us/in/indianapolis-indiana/well-done-handyman-and-home-renovations-reviews-451158.htm", "limit": 100}'
 ```
 
-Python (`pip install apify-client`):
+Python 3.11 or newer (`pip install "apify-client>=3"`):
 
 ```python
 import os
@@ -31,10 +33,10 @@ from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
 run = client.actor("carabain-digital/angi-reviews").call(run_input={'url': 'https://www.angi.com/companylist/us/in/indianapolis-indiana/well-done-handyman-and-home-renovations-reviews-451158.htm', 'limit': 100})
-items = client.dataset(run["defaultDatasetId"]).list_items().items
+items = client.dataset(run.default_dataset_id).list_items().items
 ```
 
-MCP: add the Apify MCP server with this Actor as a tool: `https://mcp.apify.com/?actors=carabain-digital/angi-reviews`.
+MCP: add the Apify MCP server with this Actor as a tool: `https://mcp.apify.com/?tools=carabain-digital/angi-reviews`.
 
 ## Input
 
