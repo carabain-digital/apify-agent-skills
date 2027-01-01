@@ -120,7 +120,7 @@ One dataset item per result. Main fields: `isin`, `name`, `event`, `status`, `di
 
 ## Price
 
-Pay per result: $1.00 per 1,000 dividend or splits on the Apify Free plan, less on paid plans. No subscription; Apify bills the run to the user's account.
+Pay per result: $1.00 per 1,000 dividend or splits on the Apify Free plan, less on paid plans, plus $0.01 per run start on the Free plan (next to nothing on paid plans). No subscription; Apify bills the run to the user's account.
 
 Store page, reviews and full documentation: [EU Dividends & Splits by ISIN](https://apify.com/carabain-digital/eu-dividends?fpr=4ijnom)
 
